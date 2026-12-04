@@ -53,7 +53,7 @@
      "stem": "Two psychologists study the same teenager's anxiety. One looks at how the teen's thoughts about failing a test make the anxiety worse; the other looks at how praise and punishment from parents shaped it. Which pair of perspectives are they using?",
      "options": [
       "Cognitive, then behavioral",
-      "Psychodynamic, then humanistic, since both look at the teen's inner feelings and growth",
+      "Psychodynamic, then humanistic",
       "Behavioral, then cognitive",
       "Biological, then sociocultural"
      ],
@@ -72,7 +72,7 @@
      "topic": "Unit 0: Perspectives",
      "stem": "A researcher argues that fear of snakes is common because ancestors who avoided snakes were more likely to survive and pass on their genes. Which perspective is this?",
      "options": [
-      "Biological, because fear is produced by the amygdala and other parts of the brain",
+      "Biological",
       "Evolutionary",
       "Behavioral",
       "Psychodynamic"
@@ -93,7 +93,7 @@
      "stem": "A therapist believes a client's depression stems from feeling that she can only earn her parents' love by being perfect, and focuses on helping her reach her potential. Which perspective fits BEST?",
      "options": [
       "Humanistic",
-      "Psychodynamic, because the therapist is digging into the client's childhood relationships",
+      "Psychodynamic",
       "Cognitive",
       "Sociocultural"
      ],
@@ -112,7 +112,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "What is the dependent variable in the music study?",
      "options": [
-      "Whether students studied in silence or with music playing while they learned",
+      "Studying in silence or with music",
       "The basketball practice",
       "Words recalled an hour later",
       "The 60 volunteers"
@@ -134,7 +134,7 @@
      "stem": "Which is the BEST reason the researchers can't conclude that music with lyrics CAUSED lower recall?",
      "options": [
       "Gym noise is a confounding variable",
-      "The study is correlational because it compares two groups of students instead of one",
+      "The study is correlational, not an experiment",
       "The sample is too large",
       "Recall wasn't operationally defined"
      ],
@@ -154,7 +154,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Why did the researchers RANDOMLY ASSIGN students to groups?",
      "options": [
-      "To make sure the sample represents all high school students in the whole country",
+      "To make the sample represent all students",
       "To create a placebo effect",
       "To spread out differences between people",
       "To guarantee the results are significant"
@@ -175,7 +175,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Which conclusion about the phone study is BEST supported?",
      "options": [
-      "Using a phone after 10 p.m. causes teens to sleep fewer hours each night",
+      "Using a phone late at night causes less sleep",
       "Phone use and sleep are unrelated",
       "More phone time goes with less sleep",
       "More phone time goes with more sleep"
@@ -196,7 +196,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Which correlation would show a STRONGER relationship than r = −0.45?",
      "options": [
-      "r = +0.30, because positive correlations are always stronger than negative ones",
+      "r = +0.30 (positive)",
       "r = −0.80",
       "r = 0.00",
       "r = −0.20"
@@ -218,7 +218,7 @@
      "stem": "After a team loses, a fan says, \"I knew all along they'd lose.\" A week earlier he'd predicted a win. This is:",
      "options": [
       "Hindsight bias",
-      "Overconfidence, because he is far too sure about how much he knows about sports",
+      "Overconfidence",
       "The Barnum effect",
       "The gambler's fallacy"
      ],
@@ -237,7 +237,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Workers on an assembly line become more productive just because they know researchers are watching. This BEST illustrates:",
      "options": [
-      "The placebo effect, since the workers expect the study to make them more productive",
+      "The placebo effect",
       "The Hawthorne effect",
       "Social desirability bias",
       "A confounding variable from the DV"
@@ -257,7 +257,7 @@
      "topic": "Unit 0: Research Methods",
      "stem": "In a drug study, neither participants nor the researchers who measure symptoms know who got the real drug. This design mainly protects against:",
      "options": [
-      "Too small a sample, because hiding the groups makes the sample larger and more varied",
+      "A sample that's too small to trust",
       "Random sampling errors",
       "Expectations biasing results",
       "Confusing IV and DV"
@@ -277,7 +277,7 @@
      "topic": "Unit 0: Statistics",
      "stem": "Which measure of central tendency is MOST affected by the score of 4?",
      "options": [
-      "The median, because it is calculated from every single score in the data set",
+      "The median",
       "The mode",
       "None of them",
       "The mean"
@@ -298,7 +298,7 @@
      "topic": "Unit 0: Statistics",
      "stem": "The quiz scores are best described as:",
      "options": [
-      "Positively skewed, because most of the scores are piled up near the high end of the scale",
+      "Positively skewed",
       "Negatively skewed",
       "Normally distributed",
       "Bimodal"
@@ -319,7 +319,7 @@
      "topic": "Unit 0: Statistics",
      "stem": "IQ scores are normally distributed with a mean of 100 and a standard deviation of 15. About what percent of people score between 85 and 115?",
      "options": [
-      "About 95%, because almost everyone falls within that range of scores",
+      "About 95% of scores",
       "About 50%",
       "About 34%",
       "About 68%"
@@ -339,7 +339,7 @@
      "topic": "Unit 0: Statistics",
      "stem": "A study finds p = .02 for the difference between two groups. What does this MOST directly mean?",
      "options": [
-      "The difference is large enough to matter in everyday life for most people",
+      "The difference matters in everyday life",
       "There's a 2% chance the hypothesis is true",
       "The study must be replicated twice",
       "The difference is unlikely to be chance"

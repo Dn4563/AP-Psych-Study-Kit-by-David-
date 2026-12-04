@@ -30,7 +30,7 @@
      "topic": "Unit 1: The Neuron",
      "stem": "A stronger stimulus makes a neuron fire more often, but each action potential is the same size. This illustrates:",
      "options": [
-      "The refractory period, because the neuron must rest for a moment after every signal it sends",
+      "The neuron's refractory period",
       "Reuptake",
       "The all-or-none principle",
       "Myelination"
@@ -50,7 +50,7 @@
      "topic": "Unit 1: The Neuron",
      "stem": "In multiple sclerosis, damage to which structure slows signals along the axon?",
      "options": [
-      "The dendrites, since they carry messages away from the cell body toward other neurons",
+      "The dendrites of the neuron",
       "The myelin sheath",
       "The synapse",
       "The soma"
@@ -71,7 +71,7 @@
      "stem": "A patient with Parkinson's-like tremors is given a drug that increases activity of the neurotransmitter most linked to movement and reward. Which neurotransmitter is targeted?",
      "options": [
       "Dopamine",
-      "Serotonin, the chemical that controls movement, reward and most kinds of learning",
+      "Serotonin",
       "GABA",
       "Endorphins"
      ],
@@ -90,7 +90,7 @@
      "topic": "Unit 1: Neurotransmitters",
      "stem": "An SSRI helps depression by:",
      "options": [
-      "Blocking serotonin receptors, so less of the chemical can reach the next neuron at all",
+      "Blocking the serotonin receptors on the next neuron",
       "Leaving more serotonin in the synapse",
       "Increasing dopamine release",
       "Speeding up reuptake"
@@ -111,7 +111,7 @@
      "stem": "A hiker hears a rattlesnake; her heart races, her pupils widen and digestion slows. Ten minutes later, safe, her heart rate returns to normal. Which systems acted, in order?",
      "options": [
       "Sympathetic, then parasympathetic",
-      "Parasympathetic, then sympathetic, since the calming system always acts first in danger",
+      "Parasympathetic first, then sympathetic",
       "Somatic, then autonomic",
       "Central, then endocrine only"
      ],
@@ -131,7 +131,7 @@
      "stem": "Touching a hot stove, Ana pulls her hand back before she feels pain. This happens because:",
      "options": [
       "A spinal reflex acts first",
-      "Motor neurons carry the pain message to her brain, which decides to move the hand",
+      "Motor neurons send pain to the brain",
       "Her endocrine system releases adrenaline",
       "Glial cells send the message"
      ],
@@ -150,7 +150,7 @@
      "topic": "Unit 1: Nervous & Endocrine Systems",
      "stem": "Why is a hormone's effect usually slower and longer-lasting than a neurotransmitter's?",
      "options": [
-      "It moves directly across the synapse, which takes longer than an action potential",
+      "It moves directly across the synapse",
       "It travels through the blood",
       "It's produced by glial cells",
       "It only acts during sleep"
@@ -170,7 +170,7 @@
      "topic": "Unit 1: The Brain",
      "stem": "Where is the damage most likely located?",
      "options": [
-      "The left motor cortex, since each side of the brain controls the hand on the same side",
+      "The left motor cortex",
       "The left occipital lobe",
       "The cerebellum",
       "The right motor cortex"
@@ -192,7 +192,7 @@
      "stem": "After an injury, a man can't form new long-term memories of events, but his old memories and personality are intact. Which structure was MOST likely damaged?",
      "options": [
       "The hippocampus",
-      "The amygdala, because it stores memories of every event that happens to a person",
+      "The limbic system's amygdala",
       "The thalamus",
       "Broca's area"
      ],
@@ -211,7 +211,7 @@
      "topic": "Unit 1: The Brain",
      "stem": "A rat with damage to its ventromedial hypothalamus keeps eating even after it's full. This suggests the VMH normally:",
      "options": [
-      "Triggers hunger, so damaging it makes the rat hungrier than it was before",
+      "Triggers hunger, so the rat eats more",
       "Controls balance",
       "Signals fullness and stops eating",
       "Relays vision"
@@ -231,7 +231,7 @@
      "topic": "Unit 1: The Brain",
      "stem": "A researcher wants to see which brain areas are most active while people solve math problems, moment by moment. Which method fits BEST?",
      "options": [
-      "A CT scan, because it shows the brain's structure in fine detail with X-rays",
+      "A CT scan",
       "A lobotomy",
       "An MRI",
       "fMRI"
@@ -251,7 +251,7 @@
      "topic": "Unit 1: The Brain",
      "stem": "A child recovers language after surgery removed part of her left hemisphere, as other areas take over. This BEST illustrates:",
      "options": [
-      "Brain lateralization, because language moved entirely into the left hemisphere",
+      "Brain lateralization",
       "Neurogenesis alone",
       "Contralateral control",
       "Plasticity"
@@ -271,7 +271,7 @@
      "topic": "Unit 1: Vision",
      "stem": "After staring at a red square for a minute, Jo looks at a white wall and sees a green square. Which theory best explains this?",
      "options": [
-      "Trichromatic theory, which says the eye has three kinds of cones for red, green and blue",
+      "The trichromatic theory of color",
       "Gate control theory",
       "Feature detection",
       "Opponent-process theory"
@@ -292,7 +292,7 @@
      "stem": "Walking from bright sunlight into a dark theater, Sam can barely see at first. Which cells gradually let him see?",
      "options": [
       "Rods",
-      "Cones, because they are the receptors that detect fine detail and color in dim light",
+      "Cones",
       "Ganglion cells",
       "Bipolar cells"
      ],
@@ -311,7 +311,7 @@
      "topic": "Unit 1: Hearing & Senses",
      "stem": "An older adult has hearing loss because hair cells in his cochlea are damaged. Which type of hearing loss is this, and what may help?",
      "options": [
-      "Conduction; a cochlear implant, since it sends vibrations to the eardrum more loudly",
+      "Conduction deafness; a cochlear implant",
       "Sensorineural; a cochlear implant",
       "Conduction; nothing can help",
       "Sensorineural; ear drops"
@@ -331,7 +331,7 @@
      "topic": "Unit 1: Hearing & Senses",
      "stem": "Rubbing a stubbed toe makes it hurt less. Which theory explains this?",
      "options": [
-      "Opponent-process theory, because pleasant touch and pain are opposite sensations",
+      "Opponent-process theory",
       "Weber's law",
       "Gate control theory",
       "Sensory adaptation"
@@ -352,7 +352,7 @@
      "stem": "Zelotrin is BEST classified as:",
      "options": [
       "A stimulant that acts as an agonist",
-      "A depressant that acts as an antagonist, since it blocks something at the synapse",
+      "A depressant that acts as an antagonist",
       "A hallucinogen",
       "An opioid"
      ],
@@ -372,7 +372,7 @@
      "topic": "Unit 1: Drugs",
      "stem": "Needing a bigger dose after four weeks and feeling tired and depressed when the study ends show:",
      "options": [
-      "Withdrawal, then tolerance, since the crash always comes before the need for more",
+      "Withdrawal, then tolerance",
       "Addiction, then relapse",
       "Sensitization, then tolerance",
       "Tolerance, then withdrawal"
@@ -393,7 +393,7 @@
      "topic": "Unit 1: Sleep",
      "stem": "A teenager falls asleep at 1 a.m. and struggles to wake at 6:30 for school. Which explanation fits your notes BEST?",
      "options": [
-      "Teenagers need less sleep than adults, so waking at 6:30 shouldn't be a problem",
+      "Teenagers need less sleep than adults do",
       "Teens' circadian rhythm shifts later",
       "He has narcolepsy",
       "Melatonin rises earlier in teens"
@@ -413,7 +413,7 @@
      "topic": "Unit 1: Sleep",
      "stem": "A man snores loudly, briefly stops breathing many times a night and is exhausted all day. The most likely disorder is:",
      "options": [
-      "Insomnia, because he is waking up so many times every night without knowing why",
+      "Insomnia",
       "Narcolepsy",
       "Sleep apnea",
       "Night terrors"
@@ -433,7 +433,7 @@
      "topic": "Unit 1: Drugs",
      "stem": "Alcohol increases GABA's effects and slows the nervous system. A person who drinks heavily and also takes a benzodiazepine is at special risk because:",
      "options": [
-      "Alcohol is actually a stimulant, so the two drugs cancel each other out completely",
+      "Alcohol is a stimulant that cancels it out",
       "Benzodiazepines block GABA",
       "Both are depressants and add up",
       "Both are hallucinogens"
