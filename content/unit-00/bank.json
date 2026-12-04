@@ -1,0 +1,359 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "R1": {
+     "title": "Music and memory",
+     "attr": "Practice study",
+     "label": "Practice study written for this kit; the researchers and results are made up.",
+     "paras": [
+      "Researchers randomly assigned 60 high school volunteers to study a list of 40 words for 10 minutes either in silence or with music with lyrics playing. Memory was measured as the number of words recalled correctly one hour later.",
+      "Students in the music group studied in a room next to the gym, where a basketball practice was also going on."
+     ],
+     "table": [
+      [
+       "Group",
+       "Average words recalled"
+      ],
+      [
+       "Silence",
+       "24"
+      ],
+      [
+       "Music with lyrics",
+       "18"
+      ]
+     ]
+    },
+    "R2": {
+     "title": "Phone use and sleep",
+     "attr": "Practice study",
+     "label": "Practice study written for this kit; the researchers and results are made up.",
+     "paras": [
+      "A researcher surveyed 500 teenagers about how many minutes they spend on their phones after 10 p.m. and how many hours they sleep. She found a correlation of r = −0.45 between minutes on the phone and hours of sleep."
+     ]
+    },
+    "R3": {
+     "title": "Quiz scores",
+     "attr": "Practice study",
+     "label": "Practice study written for this kit; the researchers and results are made up.",
+     "paras": [
+      "A teacher recorded the scores of 9 students on a 20-point quiz: 4, 15, 16, 16, 17, 17, 17, 18, 19."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB-00-1",
+     "type": "mcq",
+     "topic": "Unit 0: Perspectives",
+     "stem": "Two psychologists study the same teenager's anxiety. One looks at how the teen's thoughts about failing a test make the anxiety worse; the other looks at how praise and punishment from parents shaped it. Which pair of perspectives are they using?",
+     "options": [
+      "Cognitive, then behavioral",
+      "Psychodynamic, then humanistic, since both look at the teen's inner feelings and growth",
+      "Behavioral, then cognitive",
+      "Biological, then sociocultural"
+     ],
+     "ans": 0,
+     "exp": "Interpreting thoughts is the cognitive perspective; learning through reinforcement is behavioral.",
+     "why": [
+      "",
+      "Thoughts = cognitive; rewards and punishments = behavioral.",
+      "Reversed.",
+      "Neither is about brain chemistry or culture."
+     ]
+    },
+    {
+     "id": "MB-00-2",
+     "type": "mcq",
+     "topic": "Unit 0: Perspectives",
+     "stem": "A researcher argues that fear of snakes is common because ancestors who avoided snakes were more likely to survive and pass on their genes. Which perspective is this?",
+     "options": [
+      "Biological, because fear is produced by the amygdala and other parts of the brain",
+      "Evolutionary",
+      "Behavioral",
+      "Psychodynamic"
+     ],
+     "ans": 1,
+     "exp": "Explaining a behavior by its survival value is the evolutionary perspective.",
+     "why": [
+      "The argument is about natural selection, not brain structures.",
+      "",
+      "Not about learning through consequences.",
+      "Not about unconscious conflict."
+     ]
+    },
+    {
+     "id": "MB-00-3",
+     "type": "mcq",
+     "topic": "Unit 0: Perspectives",
+     "stem": "A therapist believes a client's depression stems from feeling that she can only earn her parents' love by being perfect, and focuses on helping her reach her potential. Which perspective fits BEST?",
+     "options": [
+      "Humanistic",
+      "Psychodynamic, because the therapist is digging into the client's childhood relationships",
+      "Cognitive",
+      "Sociocultural"
+     ],
+     "ans": 0,
+     "exp": "Conditions of worth and self-actualization are humanistic ideas.",
+     "why": [
+      "",
+      "The focus on conditional love and growing toward potential is humanistic.",
+      "Not focused on thought errors.",
+      "Not about culture or society."
+     ]
+    },
+    {
+     "id": "MB-00-4",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "What is the dependent variable in the music study?",
+     "options": [
+      "Whether students studied in silence or with music playing while they learned",
+      "The basketball practice",
+      "Words recalled an hour later",
+      "The 60 volunteers"
+     ],
+     "ans": 2,
+     "exp": "The DV is what's measured: number of words recalled.",
+     "why": [
+      "That's what the researchers changed: the independent variable.",
+      "That's a possible confounding variable.",
+      "",
+      "That's the sample."
+     ],
+     "src": "R1"
+    },
+    {
+     "id": "MB-00-5",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "Which is the BEST reason the researchers can't conclude that music with lyrics CAUSED lower recall?",
+     "options": [
+      "Gym noise is a confounding variable",
+      "The study is correlational because it compares two groups of students instead of one",
+      "The sample is too large",
+      "Recall wasn't operationally defined"
+     ],
+     "ans": 0,
+     "exp": "The noisy room affected only the music group, so it could explain the difference.",
+     "why": [
+      "",
+      "Random assignment and a manipulated IV make it an experiment.",
+      "60 is not too large.",
+      "It was: words recalled."
+     ],
+     "src": "R1"
+    },
+    {
+     "id": "MB-00-6",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "Why did the researchers RANDOMLY ASSIGN students to groups?",
+     "options": [
+      "To make sure the sample represents all high school students in the whole country",
+      "To create a placebo effect",
+      "To spread out differences between people",
+      "To guarantee the results are significant"
+     ],
+     "ans": 2,
+     "exp": "Random assignment balances participant differences across groups, so the IV is the main difference.",
+     "why": [
+      "That's random sampling, not assignment.",
+      "Not related.",
+      "",
+      "It doesn't guarantee that."
+     ],
+     "src": "R1"
+    },
+    {
+     "id": "MB-00-7",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "Which conclusion about the phone study is BEST supported?",
+     "options": [
+      "Using a phone after 10 p.m. causes teens to sleep fewer hours each night",
+      "Phone use and sleep are unrelated",
+      "More phone time goes with less sleep",
+      "More phone time goes with more sleep"
+     ],
+     "ans": 2,
+     "exp": "A negative correlation: as one goes up, the other tends to go down. It doesn't show cause.",
+     "why": [
+      "Correlation does not equal causation.",
+      "r = −0.45 is a moderate relationship.",
+      "",
+      "The correlation is negative."
+     ],
+     "src": "R2"
+    },
+    {
+     "id": "MB-00-8",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "Which correlation would show a STRONGER relationship than r = −0.45?",
+     "options": [
+      "r = +0.30, because positive correlations are always stronger than negative ones",
+      "r = −0.80",
+      "r = 0.00",
+      "r = −0.20"
+     ],
+     "ans": 1,
+     "exp": "The closer to ±1, the stronger; −0.80 is stronger than −0.45.",
+     "why": [
+      "Strength is about distance from 0, not the sign.",
+      "",
+      "No relationship.",
+      "Closer to 0, so weaker."
+     ],
+     "src": "R2"
+    },
+    {
+     "id": "MB-00-9",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "After a team loses, a fan says, \"I knew all along they'd lose.\" A week earlier he'd predicted a win. This is:",
+     "options": [
+      "Hindsight bias",
+      "Overconfidence, because he is far too sure about how much he knows about sports",
+      "The Barnum effect",
+      "The gambler's fallacy"
+     ],
+     "ans": 0,
+     "exp": "Hindsight bias is the 'I knew it all along' feeling after an outcome is known.",
+     "why": [
+      "",
+      "He's rewriting what he 'knew' after the fact.",
+      "That's accepting vague descriptions.",
+      "That's about chance outcomes evening out."
+     ]
+    },
+    {
+     "id": "MB-00-10",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "Workers on an assembly line become more productive just because they know researchers are watching. This BEST illustrates:",
+     "options": [
+      "The placebo effect, since the workers expect the study to make them more productive",
+      "The Hawthorne effect",
+      "Social desirability bias",
+      "A confounding variable from the DV"
+     ],
+     "ans": 1,
+     "exp": "Being observed changes behavior: the Hawthorne effect.",
+     "why": [
+      "No treatment is given; being observed changes behavior.",
+      "",
+      "That's about survey answers.",
+      "Not the term."
+     ]
+    },
+    {
+     "id": "MB-00-11",
+     "type": "mcq",
+     "topic": "Unit 0: Research Methods",
+     "stem": "In a drug study, neither participants nor the researchers who measure symptoms know who got the real drug. This design mainly protects against:",
+     "options": [
+      "Too small a sample, because hiding the groups makes the sample larger and more varied",
+      "Random sampling errors",
+      "Expectations biasing results",
+      "Confusing IV and DV"
+     ],
+     "ans": 2,
+     "exp": "A double-blind design guards against placebo effects and researcher bias.",
+     "why": [
+      "Blinding doesn't change sample size.",
+      "Blinding addresses expectations.",
+      "",
+      "Not what blinding does."
+     ]
+    },
+    {
+     "id": "MB-00-12",
+     "type": "mcq",
+     "topic": "Unit 0: Statistics",
+     "stem": "Which measure of central tendency is MOST affected by the score of 4?",
+     "options": [
+      "The median, because it is calculated from every single score in the data set",
+      "The mode",
+      "None of them",
+      "The mean"
+     ],
+     "ans": 3,
+     "exp": "The mean uses every value, so the outlier (4) pulls it down; the median and mode stay put.",
+     "why": [
+      "The median is the middle score; one outlier barely moves it.",
+      "The mode is 17 either way.",
+      "The mean is pulled down.",
+      ""
+     ],
+     "src": "R3"
+    },
+    {
+     "id": "MB-00-13",
+     "type": "mcq",
+     "topic": "Unit 0: Statistics",
+     "stem": "The quiz scores are best described as:",
+     "options": [
+      "Positively skewed, because most of the scores are piled up near the high end of the scale",
+      "Negatively skewed",
+      "Normally distributed",
+      "Bimodal"
+     ],
+     "ans": 1,
+     "exp": "The tail stretches toward the low end (4): negative skew, and the mean follows the tail below the median.",
+     "why": [
+      "The tail points toward the low score, so it's negative skew.",
+      "",
+      "One low outlier makes it lopsided.",
+      "There's one peak, at 17."
+     ],
+     "src": "R3"
+    },
+    {
+     "id": "MB-00-14",
+     "type": "mcq",
+     "topic": "Unit 0: Statistics",
+     "stem": "IQ scores are normally distributed with a mean of 100 and a standard deviation of 15. About what percent of people score between 85 and 115?",
+     "options": [
+      "About 95%, because almost everyone falls within that range of scores",
+      "About 50%",
+      "About 34%",
+      "About 68%"
+     ],
+     "ans": 3,
+     "exp": "About 68% fall within one standard deviation of the mean.",
+     "why": [
+      "95% is within two standard deviations, 70 to 130.",
+      "Too low.",
+      "That's only one side.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-00-15",
+     "type": "mcq",
+     "topic": "Unit 0: Statistics",
+     "stem": "A study finds p = .02 for the difference between two groups. What does this MOST directly mean?",
+     "options": [
+      "The difference is large enough to matter in everyday life for most people",
+      "There's a 2% chance the hypothesis is true",
+      "The study must be replicated twice",
+      "The difference is unlikely to be chance"
+     ],
+     "ans": 3,
+     "exp": "p < .05 means a result this large would rarely happen by chance: statistically significant.",
+     "why": [
+      "That's effect size, not significance.",
+      "Not what p means.",
+      "Not what p means.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

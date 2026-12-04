@@ -1,0 +1,92 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {},
+   "questions": [
+    {
+     "id": "MB-on-1",
+     "type": "mcq",
+     "topic": "Perception",
+     "stem": "Focused on counting basketball passes, viewers fail to notice a person in a gorilla suit walking through the game. This is:",
+     "options": [
+      "Inattentional blindness",
+      "Change blindness, because the viewers didn't notice something that changed in the scene",
+      "The cocktail party effect",
+      "Selective attention failure"
+     ],
+     "ans": 0,
+     "exp": "Failing to see an unexpected object while attention is elsewhere is inattentional blindness.",
+     "why": [
+      "",
+      "Change blindness is missing a change between views; here an unexpected object is missed.",
+      "That's noticing your name.",
+      "Not the specific term."
+     ]
+    },
+    {
+     "id": "MB-on-2",
+     "type": "mcq",
+     "topic": "Perception",
+     "stem": "You can read \"Tihs sneetnce is esay to raed\" because you use what you already know about words. This is:",
+     "options": [
+      "Bottom-up processing, because your eyes pick up each of the letters one by one",
+      "Top-down processing",
+      "The Stroop effect",
+      "Pop-out"
+     ],
+     "ans": 1,
+     "exp": "Top-down processing uses experience and expectations to interpret input.",
+     "why": [
+      "Using knowledge and expectations is top-down.",
+      "",
+      "That's naming ink colors.",
+      "That's a stimulus standing out."
+     ]
+    },
+    {
+     "id": "MB-on-3",
+     "type": "mcq",
+     "topic": "Perception",
+     "stem": "You barely notice adding one candle to a room lit by 100 candles, but you'd notice adding one to a room lit by 10. Which principle explains this?",
+     "options": [
+      "The absolute threshold, which is the smallest change you can notice 50% of the time",
+      "Sensory adaptation",
+      "Weber's law",
+      "Top-down processing"
+     ],
+     "ans": 2,
+     "exp": "The just-noticeable difference is a constant proportion of the original stimulus.",
+     "why": [
+      "That's the minimum to detect a stimulus at all.",
+      "Not about noticing differences.",
+      "",
+      "Not about proportions."
+     ]
+    },
+    {
+     "id": "MB-on-4",
+     "type": "mcq",
+     "topic": "Perception",
+     "stem": "A psychic says, \"You've had a loss that still affects you.\" Many listeners feel it's accurate. Why?",
+     "options": [
+      "It shows real clairvoyance, since the psychic couldn't have known about the losses",
+      "It's an example of precognition",
+      "Telepathy",
+      "It's vague enough to fit almost anyone"
+     ],
+     "ans": 3,
+     "exp": "General statements seem personal: the same reason the Barnum effect works.",
+     "why": [
+      "Vague statements fit almost everyone.",
+      "Not a prediction.",
+      "No evidence.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

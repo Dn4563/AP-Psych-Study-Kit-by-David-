@@ -1,0 +1,453 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "sources": {
+    "B1": {
+     "title": "Left-hand reaction time",
+     "attr": "Practice study",
+     "label": "Practice study written for this kit; the researchers and results are made up.",
+     "paras": [
+      "A neurologist asks a patient to tap a button with her left hand as fast as possible when she sees a light. The patient's reaction time is much slower than normal, and a scan shows damage in one hemisphere's motor cortex."
+     ]
+    },
+    "B2": {
+     "title": "A new stimulant",
+     "attr": "Practice study",
+     "label": "Practice study written for this kit; the researchers and results are made up.",
+     "paras": [
+      "In a lab study, a made-up drug, Zelotrin, blocks the reuptake of dopamine at the synapse. Volunteers who take it report feeling alert and energetic, and their heart rate rises.",
+      "After four weeks of daily use, volunteers need a larger dose to feel the same energy, and when the study ends some feel tired and depressed for several days."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "MB-01-1",
+     "type": "mcq",
+     "topic": "Unit 1: The Neuron",
+     "stem": "A stronger stimulus makes a neuron fire more often, but each action potential is the same size. This illustrates:",
+     "options": [
+      "The refractory period, because the neuron must rest for a moment after every signal it sends",
+      "Reuptake",
+      "The all-or-none principle",
+      "Myelination"
+     ],
+     "ans": 2,
+     "exp": "A neuron either fires fully or not at all; intensity shows up as firing rate.",
+     "why": [
+      "The refractory period limits how often, not the size.",
+      "That's about neurotransmitters returning.",
+      "",
+      "That's about speed."
+     ]
+    },
+    {
+     "id": "MB-01-2",
+     "type": "mcq",
+     "topic": "Unit 1: The Neuron",
+     "stem": "In multiple sclerosis, damage to which structure slows signals along the axon?",
+     "options": [
+      "The dendrites, since they carry messages away from the cell body toward other neurons",
+      "The myelin sheath",
+      "The synapse",
+      "The soma"
+     ],
+     "ans": 1,
+     "exp": "MS damages myelin, the fatty coating that speeds signals.",
+     "why": [
+      "Dendrites receive messages.",
+      "",
+      "Not the axon's covering.",
+      "The cell body isn't the issue."
+     ]
+    },
+    {
+     "id": "MB-01-3",
+     "type": "mcq",
+     "topic": "Unit 1: Neurotransmitters",
+     "stem": "A patient with Parkinson's-like tremors is given a drug that increases activity of the neurotransmitter most linked to movement and reward. Which neurotransmitter is targeted?",
+     "options": [
+      "Dopamine",
+      "Serotonin, the chemical that controls movement, reward and most kinds of learning",
+      "GABA",
+      "Endorphins"
+     ],
+     "ans": 0,
+     "exp": "Dopamine is involved in movement and reward; too little is linked to Parkinson's.",
+     "why": [
+      "",
+      "Serotonin is linked to mood, sleep and appetite.",
+      "Inhibitory; calms activity.",
+      "Pain relief."
+     ]
+    },
+    {
+     "id": "MB-01-4",
+     "type": "mcq",
+     "topic": "Unit 1: Neurotransmitters",
+     "stem": "An SSRI helps depression by:",
+     "options": [
+      "Blocking serotonin receptors, so less of the chemical can reach the next neuron at all",
+      "Leaving more serotonin in the synapse",
+      "Increasing dopamine release",
+      "Speeding up reuptake"
+     ],
+     "ans": 1,
+     "exp": "Selective serotonin reuptake inhibitors block reuptake, so serotonin stays active longer.",
+     "why": [
+      "That would reduce its effect.",
+      "",
+      "Wrong neurotransmitter.",
+      "It slows reuptake."
+     ]
+    },
+    {
+     "id": "MB-01-5",
+     "type": "mcq",
+     "topic": "Unit 1: Nervous & Endocrine Systems",
+     "stem": "A hiker hears a rattlesnake; her heart races, her pupils widen and digestion slows. Ten minutes later, safe, her heart rate returns to normal. Which systems acted, in order?",
+     "options": [
+      "Sympathetic, then parasympathetic",
+      "Parasympathetic, then sympathetic, since the calming system always acts first in danger",
+      "Somatic, then autonomic",
+      "Central, then endocrine only"
+     ],
+     "ans": 0,
+     "exp": "The sympathetic system arouses (fight or flight); the parasympathetic calms the body back down.",
+     "why": [
+      "",
+      "Reversed.",
+      "These are autonomic responses.",
+      "Not the best description."
+     ]
+    },
+    {
+     "id": "MB-01-6",
+     "type": "mcq",
+     "topic": "Unit 1: Nervous & Endocrine Systems",
+     "stem": "Touching a hot stove, Ana pulls her hand back before she feels pain. This happens because:",
+     "options": [
+      "A spinal reflex acts first",
+      "Motor neurons carry the pain message to her brain, which decides to move the hand",
+      "Her endocrine system releases adrenaline",
+      "Glial cells send the message"
+     ],
+     "ans": 0,
+     "exp": "Sensory neurons to interneurons in the spinal cord to motor neurons: the reflex happens before the pain signal reaches the brain.",
+     "why": [
+      "",
+      "Motor neurons carry commands out; the reflex skips the brain.",
+      "Too slow for this.",
+      "Glia support neurons."
+     ]
+    },
+    {
+     "id": "MB-01-7",
+     "type": "mcq",
+     "topic": "Unit 1: Nervous & Endocrine Systems",
+     "stem": "Why is a hormone's effect usually slower and longer-lasting than a neurotransmitter's?",
+     "options": [
+      "It moves directly across the synapse, which takes longer than an action potential",
+      "It travels through the blood",
+      "It's produced by glial cells",
+      "It only acts during sleep"
+     ],
+     "ans": 1,
+     "exp": "Hormones travel through the bloodstream; neurotransmitters cross a tiny synapse.",
+     "why": [
+      "That's how neurotransmitters work.",
+      "",
+      "Glands produce hormones.",
+      "Not true."
+     ]
+    },
+    {
+     "id": "MB-01-8",
+     "type": "mcq",
+     "topic": "Unit 1: The Brain",
+     "stem": "Where is the damage most likely located?",
+     "options": [
+      "The left motor cortex, since each side of the brain controls the hand on the same side",
+      "The left occipital lobe",
+      "The cerebellum",
+      "The right motor cortex"
+     ],
+     "ans": 3,
+     "exp": "Contralateral control: the right hemisphere's motor cortex controls the left hand.",
+     "why": [
+      "Control is contralateral.",
+      "That processes vision.",
+      "Not in a hemisphere's motor cortex.",
+      ""
+     ],
+     "src": "B1"
+    },
+    {
+     "id": "MB-01-9",
+     "type": "mcq",
+     "topic": "Unit 1: The Brain",
+     "stem": "After an injury, a man can't form new long-term memories of events, but his old memories and personality are intact. Which structure was MOST likely damaged?",
+     "options": [
+      "The hippocampus",
+      "The amygdala, because it stores memories of every event that happens to a person",
+      "The thalamus",
+      "Broca's area"
+     ],
+     "ans": 0,
+     "exp": "The hippocampus is essential for forming new explicit memories.",
+     "why": [
+      "",
+      "The amygdala is linked to fear and emotion.",
+      "Relays sensory information.",
+      "Speech production."
+     ]
+    },
+    {
+     "id": "MB-01-10",
+     "type": "mcq",
+     "topic": "Unit 1: The Brain",
+     "stem": "A rat with damage to its ventromedial hypothalamus keeps eating even after it's full. This suggests the VMH normally:",
+     "options": [
+      "Triggers hunger, so damaging it makes the rat hungrier than it was before",
+      "Controls balance",
+      "Signals fullness and stops eating",
+      "Relays vision"
+     ],
+     "ans": 2,
+     "exp": "VMH damage leads to overeating, so the VMH signals satiety; the LH signals hunger.",
+     "why": [
+      "That's the lateral hypothalamus.",
+      "That's the cerebellum.",
+      "",
+      "That's the thalamus."
+     ]
+    },
+    {
+     "id": "MB-01-11",
+     "type": "mcq",
+     "topic": "Unit 1: The Brain",
+     "stem": "A researcher wants to see which brain areas are most active while people solve math problems, moment by moment. Which method fits BEST?",
+     "options": [
+      "A CT scan, because it shows the brain's structure in fine detail with X-rays",
+      "A lobotomy",
+      "An MRI",
+      "fMRI"
+     ],
+     "ans": 3,
+     "exp": "fMRI tracks blood flow to show which areas are active.",
+     "why": [
+      "CT shows structure, not activity.",
+      "Not a research method.",
+      "Standard MRI shows structure.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-12",
+     "type": "mcq",
+     "topic": "Unit 1: The Brain",
+     "stem": "A child recovers language after surgery removed part of her left hemisphere, as other areas take over. This BEST illustrates:",
+     "options": [
+      "Brain lateralization, because language moved entirely into the left hemisphere",
+      "Neurogenesis alone",
+      "Contralateral control",
+      "Plasticity"
+     ],
+     "ans": 3,
+     "exp": "The brain can reorganize after damage, especially in children.",
+     "why": [
+      "Lateralization is specialization; recovery shows plasticity.",
+      "Rewiring, not just new neurons.",
+      "About movement and senses.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-13",
+     "type": "mcq",
+     "topic": "Unit 1: Vision",
+     "stem": "After staring at a red square for a minute, Jo looks at a white wall and sees a green square. Which theory best explains this?",
+     "options": [
+      "Trichromatic theory, which says the eye has three kinds of cones for red, green and blue",
+      "Gate control theory",
+      "Feature detection",
+      "Opponent-process theory"
+     ],
+     "ans": 3,
+     "exp": "Opposing pairs (red-green): fatigue of one side produces the afterimage.",
+     "why": [
+      "It doesn't explain afterimages.",
+      "About pain.",
+      "About edges and shapes.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-01-14",
+     "type": "mcq",
+     "topic": "Unit 1: Vision",
+     "stem": "Walking from bright sunlight into a dark theater, Sam can barely see at first. Which cells gradually let him see?",
+     "options": [
+      "Rods",
+      "Cones, because they are the receptors that detect fine detail and color in dim light",
+      "Ganglion cells",
+      "Bipolar cells"
+     ],
+     "ans": 0,
+     "exp": "Rods are sensitive to dim light; dark adaptation lets them take over.",
+     "why": [
+      "",
+      "Cones need bright light.",
+      "They relay signals; they don't detect light.",
+      "They relay signals."
+     ]
+    },
+    {
+     "id": "MB-01-15",
+     "type": "mcq",
+     "topic": "Unit 1: Hearing & Senses",
+     "stem": "An older adult has hearing loss because hair cells in his cochlea are damaged. Which type of hearing loss is this, and what may help?",
+     "options": [
+      "Conduction; a cochlear implant, since it sends vibrations to the eardrum more loudly",
+      "Sensorineural; a cochlear implant",
+      "Conduction; nothing can help",
+      "Sensorineural; ear drops"
+     ],
+     "ans": 1,
+     "exp": "Damage to cochlear hair cells or the auditory nerve is sensorineural; implants can help.",
+     "why": [
+      "Damaged hair cells mean sensorineural loss.",
+      "",
+      "Wrong type.",
+      "Ear drops won't fix hair cells."
+     ]
+    },
+    {
+     "id": "MB-01-16",
+     "type": "mcq",
+     "topic": "Unit 1: Hearing & Senses",
+     "stem": "Rubbing a stubbed toe makes it hurt less. Which theory explains this?",
+     "options": [
+      "Opponent-process theory, because pleasant touch and pain are opposite sensations",
+      "Weber's law",
+      "Gate control theory",
+      "Sensory adaptation"
+     ],
+     "ans": 2,
+     "exp": "Other touch signals 'close the gate' in the spinal cord on pain messages.",
+     "why": [
+      "That's a color theory.",
+      "About noticing differences.",
+      "",
+      "Not about blocking pain signals."
+     ]
+    },
+    {
+     "id": "MB-01-17",
+     "type": "mcq",
+     "topic": "Unit 1: Drugs",
+     "stem": "Zelotrin is BEST classified as:",
+     "options": [
+      "A stimulant that acts as an agonist",
+      "A depressant that acts as an antagonist, since it blocks something at the synapse",
+      "A hallucinogen",
+      "An opioid"
+     ],
+     "ans": 0,
+     "exp": "Blocking reuptake leaves more dopamine active (an agonist effect), and alertness plus a faster heart rate mark a stimulant.",
+     "why": [
+      "",
+      "Blocking reuptake increases dopamine's effect, and it excites the body.",
+      "No distorted perceptions.",
+      "Not acting on endorphin receptors."
+     ],
+     "src": "B2"
+    },
+    {
+     "id": "MB-01-18",
+     "type": "mcq",
+     "topic": "Unit 1: Drugs",
+     "stem": "Needing a bigger dose after four weeks and feeling tired and depressed when the study ends show:",
+     "options": [
+      "Withdrawal, then tolerance, since the crash always comes before the need for more",
+      "Addiction, then relapse",
+      "Sensitization, then tolerance",
+      "Tolerance, then withdrawal"
+     ],
+     "ans": 3,
+     "exp": "Tolerance = needing more for the same effect; withdrawal = distress after stopping.",
+     "why": [
+      "Reversed.",
+      "Not what's described.",
+      "The need for more is tolerance.",
+      ""
+     ],
+     "src": "B2"
+    },
+    {
+     "id": "MB-01-19",
+     "type": "mcq",
+     "topic": "Unit 1: Sleep",
+     "stem": "A teenager falls asleep at 1 a.m. and struggles to wake at 6:30 for school. Which explanation fits your notes BEST?",
+     "options": [
+      "Teenagers need less sleep than adults, so waking at 6:30 shouldn't be a problem",
+      "Teens' circadian rhythm shifts later",
+      "He has narcolepsy",
+      "Melatonin rises earlier in teens"
+     ],
+     "ans": 1,
+     "exp": "In adolescence the circadian rhythm shifts later, so teens are 'night owls'.",
+     "why": [
+      "Teens need plenty of sleep; their timing shifts later.",
+      "",
+      "No sudden sleep attacks are described.",
+      "It shifts later."
+     ]
+    },
+    {
+     "id": "MB-01-20",
+     "type": "mcq",
+     "topic": "Unit 1: Sleep",
+     "stem": "A man snores loudly, briefly stops breathing many times a night and is exhausted all day. The most likely disorder is:",
+     "options": [
+      "Insomnia, because he is waking up so many times every night without knowing why",
+      "Narcolepsy",
+      "Sleep apnea",
+      "Night terrors"
+     ],
+     "ans": 2,
+     "exp": "Repeated pauses in breathing during sleep = sleep apnea.",
+     "why": [
+      "Stopping breathing points to apnea.",
+      "Sudden sleep attacks.",
+      "",
+      "Mostly in children; intense fear."
+     ]
+    },
+    {
+     "id": "MB-01-21",
+     "type": "mcq",
+     "topic": "Unit 1: Drugs",
+     "stem": "Alcohol increases GABA's effects and slows the nervous system. A person who drinks heavily and also takes a benzodiazepine is at special risk because:",
+     "options": [
+      "Alcohol is actually a stimulant, so the two drugs cancel each other out completely",
+      "Benzodiazepines block GABA",
+      "Both are depressants and add up",
+      "Both are hallucinogens"
+     ],
+     "ans": 2,
+     "exp": "Two depressants together can slow breathing dangerously.",
+     "why": [
+      "Alcohol is a depressant.",
+      "They increase GABA's effect.",
+      "",
+      "No."
+     ]
+    }
+   ]
+  }
+ ]
+}
