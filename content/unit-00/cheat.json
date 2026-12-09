@@ -1,5 +1,15 @@
 [
  {
+  "title": "Big ideas",
+  "kind": "list",
+  "items": [
+   "Psychology is a science: claims are tested, not trusted. Curiosity, skepticism and humility (the scientific attitude).",
+   "Common sense fails because of hindsight bias, overconfidence and seeing order in random events.",
+   "Only an experiment (random assignment + a manipulated IV) can show cause and effect.",
+   "Statistics describe data (mean, SD) and decide if a result is likely real (significance)."
+  ]
+ },
+ {
   "title": "The seven perspectives in one word each",
   "kind": "table",
   "rows": [
@@ -35,6 +45,27 @@
     "Sociocultural",
     "Culture"
    ]
+  ]
+ },
+ {
+  "title": "Must-know terms",
+  "kind": "list",
+  "items": [
+   "Hindsight bias: \"I knew it all along\" after learning the outcome",
+   "Theory: an explanation that organizes observations",
+   "Hypothesis: a testable prediction drawn from a theory",
+   "Falsifiable: a claim that could be shown wrong by evidence",
+   "Operational definition: exactly how a variable is measured, so others can replicate",
+   "Replication: repeating a study to see if the result holds",
+   "Random sample: everyone in the population has an equal chance to be picked",
+   "Convenience sample: whoever is easy to reach (not representative)",
+   "Third variable: a hidden factor that drives both correlated variables",
+   "Illusory correlation: seeing a link that isn't there",
+   "Regression to the mean: extreme scores drift back toward average",
+   "Confounding variable: anything besides the IV that could change the DV",
+   "Placebo: a fake treatment, so expectations can be measured",
+   "Double blind: neither participants nor researchers know who got the treatment",
+   "Meta-analysis: combining the results of many studies"
   ]
  },
  {
@@ -74,33 +105,79 @@
   ]
  },
  {
-  "title": "Experiment vocabulary",
+  "title": "Comparisons",
+  "kind": "table",
+  "rows": [
+   [
+    "This",
+    "vs. this"
+   ],
+   [
+    "Random sample (who is IN the study)",
+    "Random assignment (which GROUP they go to)"
+   ],
+   [
+    "Independent variable: what is changed",
+    "Dependent variable: what is measured"
+   ],
+   [
+    "Single blind: participants don't know",
+    "Double blind: nobody in the room knows"
+   ],
+   [
+    "Positive correlation: both go the same way",
+    "Negative correlation: one up, one down"
+   ],
+   [
+    "Range: highest − lowest (one outlier wrecks it)",
+    "Standard deviation: average spread from the mean"
+   ],
+   [
+    "Statistical significance: probably not chance",
+    "Effect size: how big the difference is"
+   ]
+  ]
+ },
+ {
+  "title": "Cause and effect",
   "kind": "list",
   "items": [
-   "IV = what the researcher changes. DV = what gets measured.",
-   "Experimental group gets the IV; control group doesn't.",
-   "Random (representative) sample → results can generalize.",
-   "Operational definitions → the study can be replicated."
+   "Random assignment → groups start equal → a difference in the DV is caused by the IV.",
+   "Representative sample → results can be generalized to the population.",
+   "No operational definition → no replication → the finding can't be trusted.",
+   "Big outlier → mean pulled toward the tail; median barely moves."
+  ]
+ },
+ {
+  "title": "Formulas and rules",
+  "kind": "list",
+  "items": [
+   "Mean = average; median = middle; mode = most common.",
+   "Positive skew (tail right): mean > median > mode. Negative skew: the reverse.",
+   "Normal curve: about 68% within 1 SD, about 95% within 2 SD.",
+   "Correlation coefficient r runs from −1 to +1; the sign is direction, the size is strength.",
+   "p < .05 → reject the null hypothesis (statistically significant).",
+   "Percentile rank = % of scores below yours."
   ]
  },
  {
   "title": "Ethics checklist",
   "kind": "list",
   "items": [
-   "Voluntary participation, informed consent (before), debriefing (after).",
-   "Confidentiality, no long-term harm, humane treatment of animals, institutional approval."
+   "Informed consent before (assent for minors), debriefing after.",
+   "Voluntary participation, confidentiality, protection from harm.",
+   "An IRB (institutional review board) approves the study first. Animals are treated humanely."
   ]
  },
  {
-  "title": "Statistics quick rules",
+  "title": "Common traps",
   "kind": "list",
   "items": [
-   "Mean = average; median = middle; mode = most common.",
-   "Range = highest − lowest. Bigger standard deviation = more spread.",
-   "Normal curve: about 68% within 1 SD, about 95% within 2 SD.",
-   "The mean follows the tail: positive skew → mean > median > mode.",
-   "p ≤ .05 = statistically significant; effect size = how strong.",
-   "Percentile rank = % of scores below yours."
+   "r = −.80 is STRONGER than r = +.50; the minus sign only means opposite directions.",
+   "A correlation never proves cause, even a very strong one.",
+   "Random SAMPLING is not random ASSIGNMENT; only assignment lets you claim cause.",
+   "Significant does not mean important or large; check the effect size.",
+   "A placebo group is a control group, not the experimental group."
   ]
  }
 ]

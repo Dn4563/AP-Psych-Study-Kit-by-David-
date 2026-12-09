@@ -1,10 +1,21 @@
 [
  {
+  "title": "Big ideas",
+  "kind": "list",
+  "items": [
+   "Behavior is biological: neurons fire, chemicals cross synapses, hormones travel in the blood.",
+   "The brain is organized from old (brainstem: survival) to new (cortex: thinking).",
+   "Sensation is detection (bottom-up); perception is interpretation (top-down).",
+   "Drugs and sleep change consciousness by changing neurotransmitter activity."
+  ]
+ },
+ {
   "title": "Path of a neural signal",
   "kind": "list",
   "items": [
    "Dendrites → soma → axon (myelin speeds it) → terminal buttons → vesicles release neurotransmitters → synapse.",
-   "All-or-none: reach threshold and fire fully, or don't fire. Then the refractory period."
+   "All-or-none: reach threshold and fire fully, or don't fire. Then the refractory period.",
+   "Leftover neurotransmitter is taken back in (reuptake)."
   ]
  },
  {
@@ -18,7 +29,7 @@
    ],
    [
     "Acetylcholine",
-    "Movement, memory",
+    "Movement (muscles) + memory",
     "Low: Alzheimer's"
    ],
    [
@@ -28,23 +39,33 @@
    ],
    [
     "Serotonin",
-    "Mood",
+    "Mood, appetite, sleep",
     "Low: depression (SSRIs help)"
    ],
    [
+    "Norepinephrine",
+    "Fight-or-flight alertness",
+    "Low: depression, ADHD"
+   ],
+   [
     "GABA",
-    "Main inhibitor (brake)",
+    "Main inhibitor (the brake)",
     "Low: anxiety"
    ],
    [
     "Glutamate",
-    "Main excitatory",
+    "Main excitatory (the accelerator)",
     "Too much: anxiety, OCD, migraines"
    ],
    [
     "Endorphins",
     "Natural painkiller",
     "Opioids mimic them"
+   ],
+   [
+    "Substance P",
+    "Sends pain signals",
+    "Rises with stress and pain"
    ]
   ]
  },
@@ -71,6 +92,10 @@
     "Breathing, heartbeat"
    ],
    [
+    "Reticular formation",
+    "Arousal; damage → coma"
+   ],
+   [
     "Thalamus",
     "Relays senses (not smell)"
    ],
@@ -88,7 +113,7 @@
    ],
    [
     "Hypothalamus",
-    "Hunger, thirst (LH on, VMH off)"
+    "Hunger, thirst (LH on, VMH off); runs the pituitary"
    ],
    [
     "Frontal lobe",
@@ -96,7 +121,7 @@
    ],
    [
     "Parietal lobe",
-    "Touch"
+    "Touch (somatosensory cortex)"
    ],
    [
     "Temporal lobe",
@@ -109,13 +134,82 @@
   ]
  },
  {
-  "title": "Senses quick rules",
+  "title": "Must-know terms",
   "kind": "list",
   "items": [
-   "Rods = dim light, no color. Cones = color.",
-   "Trichromatic → color blindness. Opponent-process → afterimages.",
-   "Amplitude = loudness. Frequency = pitch.",
-   "Conduction loss (eardrum, ossicles) is often fixable; sensorineural (cochlea) → cochlear implant."
+   "Myelin sheath: fatty coating that speeds the signal; lost in MS",
+   "Agonist: a drug that mimics a neurotransmitter",
+   "Antagonist: a drug that blocks a neurotransmitter",
+   "Reuptake inhibitor: keeps a neurotransmitter in the synapse longer",
+   "Pituitary gland: master gland that signals the other glands",
+   "Plasticity: the brain rewiring after damage or with practice",
+   "Contralateral control: each hemisphere runs the opposite side of the body",
+   "Accommodation: the lens changes shape to focus",
+   "Feature detectors: visual cortex cells for edges, angles, motion",
+   "Retinal disparity: the two eyes' images differ more when an object is close",
+   "Vestibular sense: balance, from fluid in the semicircular canals",
+   "Kinesthesis: where your body parts are, from muscles and joints",
+   "Gate control theory: the spinal cord can block pain signals",
+   "Circadian rhythm: the body's 24-hour clock",
+   "Withdrawal: distress after stopping an addictive drug"
+  ]
+ },
+ {
+  "title": "Comparisons",
+  "kind": "table",
+  "rows": [
+   [
+    "This",
+    "vs. this"
+   ],
+   [
+    "Neurotransmitters: fast, across a synapse",
+    "Hormones: slow, through the blood, last longer"
+   ],
+   [
+    "Sympathetic: speeds up (fight or flight)",
+    "Parasympathetic: calms down (rest and digest)"
+   ],
+   [
+    "Broca's aphasia: can't PRODUCE speech",
+    "Wernicke's aphasia: can't UNDERSTAND; speech flows but makes no sense"
+   ],
+   [
+    "Rods: dim light, no color",
+    "Cones: color and detail"
+   ],
+   [
+    "Trichromatic: retina, explains color blindness",
+    "Opponent-process: brain, explains afterimages"
+   ],
+   [
+    "Amplitude → loudness",
+    "Frequency → pitch"
+   ],
+   [
+    "Conduction loss: eardrum or ossicles",
+    "Sensorineural loss: cochlea → cochlear implant"
+   ],
+   [
+    "CT / MRI: show structure",
+    "EEG / PET / fMRI: show activity"
+   ],
+   [
+    "Binocular cues: two eyes, close up",
+    "Monocular cues: one eye, far away"
+   ]
+  ]
+ },
+ {
+  "title": "Cause and effect",
+  "kind": "list",
+  "items": [
+   "Myelin breaks down (MS) → slow, jumbled signals → trouble moving.",
+   "Antibodies block ACh receptors (myasthenia gravis) → muscle weakness.",
+   "Cut corpus callosum → a word flashed to the left visual field reaches only the right hemisphere → patient says \"nothing\" but the left hand can point to it.",
+   "Cocaine blocks dopamine reuptake → dopamine stays in the synapse → euphoria, then a crash.",
+   "Lose sleep → weaker immune system, more hunger, worse memory and mood.",
+   "Phineas Gage's frontal lobe damage → personality and self-control changed."
   ]
  },
  {
@@ -139,7 +233,7 @@
    ],
    [
     "Hallucinogens",
-    "LSD, THC, ecstasy",
+    "LSD, ecstasy",
     "Distort perception"
    ],
    [
@@ -147,6 +241,27 @@
     "Heroin, morphine, codeine",
     "Endorphin agonists"
    ]
+  ]
+ },
+ {
+  "title": "Sleep rules",
+  "kind": "list",
+  "items": [
+   "Stages: NREM 1 → NREM 2 → NREM 3 (deep) → REM (dreams). Everyone dreams every night.",
+   "Night terrors happen in Stage 3 and are not remembered; nightmares are dreams.",
+   "Insomnia = can't sleep; sleep apnea = stop breathing; narcolepsy = fall asleep suddenly."
+  ]
+ },
+ {
+  "title": "Common traps",
+  "kind": "list",
+  "items": [
+   "Adrenaline, melatonin, oxytocin, leptin and ghrelin are hormones, not neurotransmitters on the list.",
+   "The thalamus relays every sense EXCEPT smell.",
+   "The left hemisphere controls the RIGHT hand; speech is usually on the left.",
+   "Endorphins END pain; Substance P SENDS it.",
+   "Sensory = afferent (arrive); motor = efferent (exit). Don't swap them.",
+   "A stronger stimulus doesn't make a stronger action potential, only more frequent firing (all-or-none)."
   ]
  }
 ]

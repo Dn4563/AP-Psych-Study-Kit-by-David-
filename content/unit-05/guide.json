@@ -176,20 +176,42 @@
  ],
  "cheat": [
   {
-   "title": "Stress",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Stress → sympathetic system → cortisol → hypertension, headaches, immunosuppression.",
-    "GAS: alarm → resistance → exhaustion.",
-    "Problem-focused coping changes the stressor; emotion-focused changes the feeling."
+    "Stress is a body response: the sympathetic system and cortisol help short-term and harm long-term.",
+    "A disorder is deviant, dysfunctional AND distressing (the 3 Ds), diagnosed with the DSM-5.",
+    "Most disorders come from several causes at once: genes, brain chemistry, learning, thinking, culture.",
+    "Treatment is biomedical (drugs, ECT) or psychotherapy; most therapists mix them (eclectic)."
    ]
   },
   {
-   "title": "The 3 Ds of a disorder",
+   "title": "Stress chain",
    "kind": "list",
    "items": [
-    "Deviant, dysfunctional (maladaptive), distressing. All three, not just unusual.",
-    "U.S. manual: DSM-5."
+    "Stressor → sympathetic system → cortisol → hypertension, headaches, immunosuppression.",
+    "GAS: alarm → resistance → exhaustion.",
+    "Eustress motivates; distress (catastrophes, life changes, daily hassles) wears you down."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "ACEs: abuse, neglect or household dysfunction before age 18; raise later health risks",
+    "Problem-focused coping: changing the stressor itself",
+    "Emotion-focused coping: changing how you feel about it",
+    "Diathesis-stress model: a genetic weakness + enough stress → disorder",
+    "Dopamine hypothesis: too much dopamine → schizophrenia's positive symptoms",
+    "Positive symptoms: something added (delusions, hallucinations)",
+    "Negative symptoms: something missing (flat affect, catatonia)",
+    "Hypomania: milder mania, the mark of Bipolar II",
+    "Fugue state: traveling away with no sense of who you are",
+    "Intern syndrome: thinking you have every disorder you study",
+    "Deinstitutionalization: closing asylums once medications worked",
+    "Unconditional positive regard: accepting the client no matter what",
+    "Socratic questioning: asking what evidence supports a thought",
+    "Negative cognitive triad: bad thoughts about self, world and future (Beck)"
    ]
   },
   {
@@ -203,6 +225,10 @@
     [
      "Specific phobia",
      "Irrational fear of one thing"
+    ],
+    [
+     "Agoraphobia",
+     "Fear of places that are hard to escape"
     ],
     [
      "Panic disorder",
@@ -230,7 +256,7 @@
     ],
     [
      "Schizophrenia",
-     "Delusions, hallucinations; 2+ symptoms, 6+ months"
+     "2+ symptoms for 6+ months"
     ],
     [
      "OCD",
@@ -270,6 +296,55 @@
      "Anxious, fearful",
      "Avoidant, dependent, OCPD"
     ]
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Bipolar I: full mania",
+     "Bipolar II: hypomania, no psychosis"
+    ],
+    [
+     "MDD: 2 weeks",
+     "Persistent depressive: 2 years"
+    ],
+    [
+     "OCD: unwanted thoughts and rituals",
+     "OCPD: rigid perfectionism as a personality style"
+    ],
+    [
+     "Systematic desensitization: fear + relaxation, step by step",
+     "Aversion therapy: pair a bad feeling with an unwanted habit"
+    ],
+    [
+     "Psychodynamic: uncover the unconscious",
+     "Humanistic: non-directive, accept the client"
+    ],
+    [
+     "Cognitive: change thoughts",
+     "Behavioral: change actions by conditioning"
+    ],
+    [
+     "DID: several identities",
+     "Schizophrenia: lost touch with reality (not \"split personality\")"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Compulsion lowers anxiety → relief reinforces it (operant conditioning) → OCD continues.",
+    "Associating a place with danger, or copying a parent's fear → phobia (behavioral cause).",
+    "Low serotonin and GABA → anxiety (biological cause).",
+    "Identical twins, only one with schizophrenia → genes are not the whole story (diathesis-stress).",
+    "New medications → deinstitutionalization → outpatient care."
    ]
   },
   {
@@ -321,16 +396,28 @@
     ],
     [
      "Cognitive",
-     "Cognitive restructuring, Beck's negative triad"
+     "Cognitive restructuring, Socratic questioning, Beck's triad"
     ],
     [
      "Behavioral",
-     "Exposure, systematic desensitization, aversion, token economy"
+     "Exposure, systematic desensitization, aversion, biofeedback"
     ],
     [
      "CBT family",
-     "CBT, DBT, REBT"
+     "CBT, DBT (borderline), REBT (Ellis: dispute irrational beliefs)"
     ]
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Schizophrenia is not multiple personalities; that is DID.",
+    "Only doctors and psychiatrists prescribe; psychologists mostly do psychotherapy.",
+    "Antipsychotics BLOCK dopamine; SSRIs block serotonin REUPTAKE (more serotonin).",
+    "Hallucinations and delusions are POSITIVE symptoms, even though they are bad.",
+    "ECT is for severe depression, not schizophrenia; its drawback is memory loss.",
+    "Eysenck (1950s) claimed therapy didn't work; later research found it does."
    ]
   }
  ]
