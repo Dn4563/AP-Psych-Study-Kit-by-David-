@@ -6,7 +6,7 @@
   "accent": "#2F6B5E",
   "accentDark": "#7FC2B1",
   "examTab": "Mock exam",
-  "midterm": {"date": "2026-12-11", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "units": ["u0", "u1", "u5", "per"], "scope": "Unit 0 (perspectives, research, statistics), Unit 1 (neuroscience, senses, sleep, drugs, with Perception) and Unit 5 (health, disorders, treatment), as listed on the official review sheet.", "verify": "Date and time: school schedule (Midterm Exam Schedule 2026). Format (50 multiple choice + 1 AAQ) and units: confirmed by David (Dec 9) and the official midterm review sheet (Dec 10). Perception is counted with Unit 1.",
+  "midterm": {"date": "2026-12-11", "time": "8–9:30 A.M.", "extraTime": "Extended time: until 10:15 A.M. (+50%) or 11 A.M. (+100%)", "mins": 90, "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "units": ["u0", "u1", "u5", "per"], "scope": "Unit 0 (perspectives, research, statistics), Unit 1 (neuroscience, senses, sleep, drugs, with Perception) and Unit 5 (health, disorders, treatment), as listed on the official review sheet.", "verify": "Date and start time: school schedule (Midterm Exam Schedule 2026). Length: 1 hour 30 minutes regular time, from David (Dec 10); the extended end times are worked out from that (+50% = 2 h 15 min, +100% = 3 h). Format (50 multiple choice + 1 AAQ) and units: confirmed by David (Dec 9) and the official midterm review sheet (Dec 10). Perception is counted with Unit 1.",
     "links": {
       "title": "Kahoot practice",
       "note": "Seven Kahoots made for this midterm. Start with Neurons and the Brain; each one opens in a new tab.",
