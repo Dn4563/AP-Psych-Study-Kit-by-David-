@@ -91,17 +91,30 @@ UNITS.forEach((U, ui) => {
   const decks = U.decks.map((id) => DECKS.find((d) => d.id === id)).sort((a, b) => !!a.opt - !!b.opt);
   const num = {};
   decks.forEach((d, i) => (num[d.id] = i + 1));
+  // cards-extra.json (ours): cards from David's class sources that Phineas's kit doesn't have.
+  //   { "decks": { "<his deck name>": { "<section>": [[term, definition, hook], ...] } },
+  //     "new": [ { "name", "sub", "sections": { "<section>": [[term, definition, hook], ...] } } ] }
+  // Rows join his section of the same name (or a new section at the end of that deck); "new" decks go after his.
+  const EXTRA = ownJSON("cards-extra.json", {});
+  const extraRows = (deck, sec) => ((EXTRA.decks || {})[deck] || {})[sec] || [];
+  (EXTRA.new || []).forEach((n, i) => (num["extra:" + i] = decks.length + i + 1));
+  Object.keys(EXTRA.decks || {}).forEach((k) => {
+    if (!decks.some((d) => d.name.replace(/^Optional:\s*/, "") === k)) throw new Error(ours.dir + "/cards-extra.json: no deck named " + k);
+  });
 
   // cards.md
   let md = "";
   const terms = [];
-  decks.forEach((d) => {
+  decks.concat((EXTRA.new || []).map((n, i) => ({ id: "extra:" + i, name: n.name, sub: n.sub, extra: n.sections }))).forEach((d) => {
     const name = d.name.replace(/^Optional:\s*/, "");
     md += "# Deck " + num[d.id] + ": " + name + (d.opt ? " (optional)" : "") + "\n\n";
     if (d.sub) md += "> " + cell(d.sub).replace(/\\\|/g, "|") + "\n\n";
     const rows = RAW.filter((r) => r[0] === d.id && !HIDDEN.has(r[0] + "|" + r[2]));
+    if (d.extra) Object.keys(d.extra).forEach((s) => d.extra[s].forEach((c) => rows.push([d.id, s].concat(c))));
     const secs = [];
     rows.forEach((r) => secs.indexOf(r[1]) < 0 && secs.push(r[1]));
+    Object.keys((EXTRA.decks || {})[name] || {}).forEach((s) => secs.indexOf(s) < 0 && secs.push(s));
+    if (!d.extra) secs.forEach((s) => extraRows(name, s).forEach((c) => rows.push([d.id, s].concat(c))));
     secs.forEach((s) => {
       md += "## " + s + "\n\n" + (INTROS[name + "|" + s] || INTROS[s] ? "> " + cell(INTROS[name + "|" + s] || INTROS[s]) + "\n\n" : "") + "| Term | Definition | Hook |\n|---|---|---|\n";
       rows.filter((r) => r[1] === s).forEach((r) => {

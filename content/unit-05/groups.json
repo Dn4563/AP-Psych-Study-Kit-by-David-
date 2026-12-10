@@ -2,8 +2,8 @@
   "11": [
     {
       "name": "Treatment: History & Medications",
-      "intro": "How treatment has changed, what treatment looks like today, medications, and brain treatments.",
-      "sections": ["History", "Treatment today", "Medications", "Brain treatments"]
+      "intro": "How treatment has changed, what treatment looks like today, who treats disorders, medications, and brain treatments.",
+      "sections": ["History", "Treatment today", "Who treats disorders", "Medications", "Brain treatments"]
     },
     {
       "name": "Treatment: Basics, Psychodynamic & Humanistic",

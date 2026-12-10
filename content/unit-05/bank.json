@@ -71,16 +71,16 @@
      "stem": "Instead of worrying, Leo makes a study schedule and asks his teacher for help with the topics he finds hardest. This is:",
      "options": [
       "Emotion-focused coping skills",
-      "Problem-focused coping",
       "Tend-and-befriend",
+      "Problem-focused coping",
       "Distress"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Changing the stressor itself is problem-focused coping.",
      "why": [
       "He's tackling the cause directly.",
-      "",
       "Not mainly about bonding with others.",
+      "",
       "That's the stress itself."
      ]
     },
@@ -90,16 +90,16 @@
      "topic": "Unit 5: Anxiety Disorders",
      "stem": "Ray's symptoms BEST fit:",
      "options": [
-      "Panic disorder with agoraphobia",
       "Generalized anxiety disorder",
+      "Panic disorder with agoraphobia",
       "Specific phobia",
       "Major depressive disorder"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Excessive, hard-to-control worry about many things for 6+ months = GAD.",
      "why": [
-      "He has no sudden panic attacks.",
       "",
+      "He has no sudden panic attacks.",
       "His worry isn't about one object or situation.",
       "Worry, not depressed mood, is central."
      ],
@@ -132,18 +132,18 @@
      "topic": "Unit 5: Depressive & Bipolar",
      "stem": "For a week, Nia slept 3 hours a night, talked rapidly, spent her savings on a business idea and felt she could do anything. Months earlier she had a major depressive episode. The BEST diagnosis is:",
      "options": [
-      "Bipolar I disorder",
       "Bipolar II disorder",
       "Persistent depressive disorder",
-      "Major depressive disorder"
+      "Major depressive disorder",
+      "Bipolar I disorder"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "A full manic episode (a week, severe) points to Bipolar I.",
      "why": [
-      "",
       "Bipolar II has hypomania, not full mania.",
       "Doesn't include mania.",
-      "Mania rules it out."
+      "Mania rules it out.",
+      ""
      ]
     },
     {
@@ -172,17 +172,17 @@
      "topic": "Unit 5: Schizophrenia",
      "stem": "Identical twins share a genetic risk for schizophrenia, but only the one who goes through years of severe stress develops it. Which model explains this?",
      "options": [
+      "Diathesis-stress",
       "The dopamine hypothesis",
       "Tend-and-befriend",
-      "Diathesis-stress",
       "The 3 Ds"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "A predisposition (diathesis) plus environmental stress triggers the disorder.",
      "why": [
+      "",
       "That's about brain chemistry; the twins differ in stress.",
       "A stress response.",
-      "",
       "Criteria for a disorder."
      ]
     },
@@ -192,18 +192,18 @@
      "topic": "Unit 5: OCD & Trauma",
      "stem": "Mia checks the stove 20 times before leaving home because each check briefly lowers her anxiety. The behavioral explanation is that checking is:",
      "options": [
+      "Negatively reinforced",
       "Positively reinforced each time",
       "Punished",
-      "A delusion",
-      "Negatively reinforced"
+      "A delusion"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "Relief from anxiety (removing something unpleasant) strengthens the compulsion.",
      "why": [
+      "",
       "Removing anxiety is negative reinforcement.",
       "Punishment would reduce checking.",
-      "She knows it's excessive.",
-      ""
+      "She knows it's excessive."
      ]
     },
     {
@@ -214,16 +214,16 @@
      "options": [
       "Specific phobia; flat affect",
       "GAD; compulsions",
-      "OCD; obsessions",
-      "PTSD; hypervigilance"
+      "PTSD; hypervigilance",
+      "OCD; obsessions"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "Trauma followed by flashbacks, avoidance and being on edge fits PTSD.",
      "why": [
       "A trauma with nightmares and startle points to PTSD.",
       "Not generalized worry.",
-      "No obsessions or compulsions.",
-      ""
+      "",
+      "No obsessions or compulsions."
      ]
     },
     {
@@ -233,16 +233,16 @@
      "stem": "A woman is found in another city with no memory of who she is or how she got there. This is MOST likely:",
      "options": [
       "Dissociative identity disorder (DID)",
-      "Dissociative amnesia with fugue",
       "Schizophrenia",
+      "Dissociative amnesia with fugue",
       "Bipolar disorder"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Memory loss plus unplanned travel is a fugue state.",
      "why": [
       "No alternate identities are described.",
-      "",
       "No delusions or hallucinations.",
+      "",
       "Not mood-related."
      ]
     },
@@ -273,16 +273,16 @@
      "stem": "A college student studying disorders becomes convinced she has several of them. This is called:",
      "options": [
       "Hypochondria",
-      "The Barnum effect",
       "Intern syndrome",
+      "The Barnum effect",
       "Dissociation"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "Students learning about disorders often see the symptoms in themselves.",
      "why": [
       "Your notes name intern syndrome.",
-      "Close, but the term for this is intern syndrome.",
       "",
+      "Close, but the term for this is intern syndrome.",
       "Not related."
      ]
     },
@@ -313,17 +313,17 @@
      "topic": "Unit 5: Treatment",
      "stem": "Which conclusion is BEST supported by the therapy comparison?",
      "options": [
-      "Group 1's approach worked better for this fear",
       "Person-centered therapy doesn't work for any problem",
       "Both worked equally",
+      "Group 1's approach worked better for this fear",
       "Medication would work better"
      ],
-     "ans": 0,
+     "ans": 2,
      "exp": "With random assignment, the 70% vs. 25% difference supports Group 1's behavioral approach for flying fear.",
      "why": [
-      "",
       "One study on one fear can't show that.",
       "70% vs. 25%.",
+      "",
       "No medication was tested."
      ],
      "src": "D2"
@@ -334,16 +334,16 @@
      "topic": "Unit 5: Treatment",
      "stem": "A patient taking an antipsychotic for years develops involuntary facial twitches. This side effect is:",
      "options": [
-      "Tardive dyskinesia",
       "Withdrawal from the drug",
+      "Tardive dyskinesia",
       "Catatonic stupor",
       "Mania"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Long-term antipsychotic use can cause tardive dyskinesia, involuntary movements.",
      "why": [
-      "",
       "He is still taking it.",
+      "",
       "A symptom of schizophrenia, not a side effect.",
       "Not a movement side effect."
      ]
@@ -354,18 +354,18 @@
      "topic": "Unit 5: Treatment",
      "stem": "A therapist asks, \"What evidence do you have that everyone at school thinks you're a failure?\" This technique is:",
      "options": [
-      "Socratic questioning",
       "Free association about the topic",
       "Active listening",
-      "Dream interpretation"
+      "Dream interpretation",
+      "Socratic questioning"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Questioning the evidence for irrational beliefs is a cognitive therapy technique.",
      "why": [
-      "",
       "The therapist is challenging a belief with questions.",
       "That's reflecting, not challenging.",
-      "Not about dreams."
+      "Not about dreams.",
+      ""
      ]
     },
     {
@@ -386,6 +386,186 @@
       "",
       "Only one approach.",
       "Person-centered, one approach."
+     ]
+    },
+    {
+     "id": "MB-05-19",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "Every year from November to March, Lena oversleeps, craves carbohydrates, gains weight and withdraws from friends; from April to October she feels fine. She has never had a manic or hypomanic episode. Which diagnosis and treatment fit BEST?",
+     "options": [
+      "Bipolar II, treated with lithium",
+      "SAD, treated with daily light therapy",
+      "Persistent depressive disorder, treated with ECT",
+      "GAD, treated with benzodiazepines"
+     ],
+     "ans": 1,
+     "exp": "Depression that returns with the season is seasonal affective disorder; light therapy is a common treatment.",
+     "why": [
+      "Feeling fine in spring isn't hypomania, and she has never had one.",
+      "",
+      "Her symptoms lift for half of each year.",
+      "Her problem is low mood, not worry."
+     ]
+    },
+    {
+     "id": "MB-05-20",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "Marco, 9, has an average IQ but reads two years below grade level despite good teaching. His cousin, also 9, has trouble learning in every subject and with daily tasks like dressing. Which pair of diagnoses fits?",
+     "options": [
+      "Intellectual disability; specific learning disability",
+      "Dementia; learning disability",
+      "ADHD; autism spectrum disorder",
+      "Learning disability; intellectual disability"
+     ],
+     "ans": 3,
+     "exp": "A learning disability is one weak area with average or better intelligence; an intellectual disability limits thinking and adaptive behavior overall.",
+     "why": [
+      "Reversed: Marco's intelligence is average.",
+      "Neither child is declining from a medical disease.",
+      "Nothing describes attention or social problems.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-05-21",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "Which case BEST shows dementia rather than normal forgetting or a dissociative disorder?",
+     "options": [
+      "Steady memory loss and getting lost at home",
+      "Forgetting a trauma after a car crash",
+      "Sometimes forgetting where the keys are",
+      "Waking up in another city with no sense of identity"
+     ],
+     "ans": 0,
+     "exp": "Dementia: memory loss plus at least one other lost ability, from a medical disease.",
+     "why": [
+      "",
+      "That fits dissociative amnesia.",
+      "That is normal forgetting.",
+      "That is a fugue state."
+     ]
+    },
+    {
+     "id": "MB-05-22",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "Ben has felt healthy for years, but he is convinced a slight cough means lung cancer. Three clear scans haven't calmed him, and he books new appointments weekly. Which diagnosis fits BEST?",
+     "options": [
+      "Illness anxiety disorder",
+      "Somatic symptom disorder",
+      "Panic disorder with agoraphobia",
+      "Delusional schizophrenia"
+     ],
+     "ans": 0,
+     "exp": "Fear of having a serious disease despite reassurance = illness anxiety disorder (formerly hypochondriasis).",
+     "why": [
+      "",
+      "That centers on real, distressing symptoms such as pain; Ben's focus is fear of a disease.",
+      "He doesn't have sudden attacks of intense fear.",
+      "No other psychotic symptoms are described."
+     ]
+    },
+    {
+     "id": "MB-05-23",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "During stressful exams, Tess feels like she is watching herself from across the room, as if in a movie. She knows this isn't really happening and has no memory gaps. Which disorder fits BEST?",
+     "options": [
+      "Dissociative identity disorder",
+      "Schizophrenia",
+      "Dissociative amnesia",
+      "Depersonalization disorder"
+     ],
+     "ans": 3,
+     "exp": "Feeling detached from yourself while knowing it isn't real = depersonalization.",
+     "why": [
+      "She has no separate identities or memory gaps.",
+      "She knows it isn't real, so she hasn't lost touch with reality.",
+      "She has no memory gaps.",
+      ""
+     ]
+    },
+    {
+     "id": "MB-05-24",
+     "type": "mcq",
+     "topic": "Unit 5: Treatment",
+     "stem": "A client needs medication for severe bipolar disorder, ongoing therapy, and help finding affordable housing near her family. Which professionals fit these three needs, in order?",
+     "options": [
+      "Clinical psychologist, psychiatrist, school counselor",
+      "Psychiatrist, clinical psychologist, social worker",
+      "Social worker, psychiatrist, psychologist",
+      "Counselor, social worker, psychiatrist"
+     ],
+     "ans": 1,
+     "exp": "Only psychiatrists (M.D.s) prescribe; psychologists do therapy; social workers connect people to community support.",
+     "why": [
+      "Psychologists generally don't prescribe.",
+      "",
+      "Social workers don't prescribe.",
+      "Counselors don't prescribe."
+     ]
+    },
+    {
+     "id": "MB-05-25",
+     "type": "mcq",
+     "topic": "Unit 5: Treatment",
+     "stem": "A therapist treating a 14-year-old's eating disorder meets with the girl, her parents and her brother together to change how they argue about meals. Which kind of therapy is this?",
+     "options": [
+      "Group therapy",
+      "Psychodynamic therapy",
+      "Family therapy",
+      "Aversion therapy"
+     ],
+     "ans": 2,
+     "exp": "Family therapy treats the family as a whole to improve relationships.",
+     "why": [
+      "Group therapy brings together unrelated people with a similar problem.",
+      "No unconscious conflicts or free association.",
+      "",
+      "Nothing unpleasant is paired with a behavior."
+     ]
+    },
+    {
+     "id": "MB-05-26",
+     "type": "mcq",
+     "topic": "Unit 5: Disorders",
+     "stem": "A volunteer says people who are homeless \"must have made bad choices, so they got what they deserved.\" Which concept BEST explains her belief?",
+     "options": [
+      "The just-world phenomenon",
+      "The fundamental attribution error",
+      "Cognitive dissonance",
+      "Belief perseverance"
+     ],
+     "ans": 0,
+     "exp": "Believing the world is fair leads people to blame victims.",
+     "why": [
+      "",
+      "Close, but the key idea is that people deserve their fate.",
+      "She isn't resolving a conflict between her own beliefs and actions.",
+      "Nothing has disproven her belief."
+     ]
+    },
+    {
+     "id": "MB-05-27",
+     "type": "mcq",
+     "topic": "Unit 5: Health",
+     "stem": "Students who wrote three things they were thankful for each week reported higher well-being than students who listed daily events. Which field of psychology studies findings like this?",
+     "options": [
+      "Clinical psychology",
+      "Positive psychology",
+      "Psychoanalysis",
+      "Biological psychology"
+     ],
+     "ans": 1,
+     "exp": "Positive psychology studies strengths such as gratitude, connection and purpose.",
+     "why": [
+      "That focuses on diagnosing and treating disorders.",
+      "",
+      "That looks for unconscious conflicts.",
+      "The study measures habits and well-being, not the body."
      ]
     }
    ]

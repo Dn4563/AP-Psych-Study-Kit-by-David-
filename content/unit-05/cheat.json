@@ -35,7 +35,11 @@
    "Deinstitutionalization: closing asylums once medications worked",
    "Unconditional positive regard: accepting the client no matter what",
    "Socratic questioning: asking what evidence supports a thought",
-   "Negative cognitive triad: bad thoughts about self, world and future (Beck)"
+   "Negative cognitive triad: bad thoughts about self, world and future (Beck)",
+   "Positive psychology: studies strengths; gratitude, connection and purpose raise well-being",
+   "Just-world phenomenon: \"they got what they deserved\" (blaming victims)",
+   "Light therapy: daily bright light for seasonal affective disorder",
+   "Family therapy: treats the family together; sociocultural therapy: culture and family context"
   ]
  },
  {
@@ -93,6 +97,30 @@
    [
     "Anorexia / bulimia",
     "Restricting / binge + purge"
+   ],
+   [
+    "SAD",
+    "Depression that returns each fall or winter"
+   ],
+   [
+    "Learning / intellectual disability",
+    "One weak area, average IQ / low ability overall"
+   ],
+   [
+    "Dementia (neurocognitive)",
+    "Memory loss + one more ability, from a disease"
+   ],
+   [
+    "Depersonalization",
+    "Watching yourself from outside; knows it's not real"
+   ],
+   [
+    "Illness anxiety",
+    "Fear of a serious disease despite clear tests"
+   ],
+   [
+    "Somatic symptom",
+    "Real symptoms (pain), no medical cause, much worry"
    ]
   ]
  },
@@ -157,6 +185,14 @@
    [
     "DID: several identities",
     "Schizophrenia: lost touch with reality (not \"split personality\")"
+   ],
+   [
+    "Psychiatrist: M.D., prescribes",
+    "Clinical psychologist: Ph.D./Psy.D., tests and therapy"
+   ],
+   [
+    "Counselor: one area (school, career, marriage)",
+    "Social worker: families and groups in the community"
    ]
   ]
  },

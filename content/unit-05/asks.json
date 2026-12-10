@@ -9564,5 +9564,404 @@
    ],
    "exp": "Some disorders can't be treated well in a group."
   }
+ ],
+ "Positive psychology": [
+  {
+   "q": "A researcher studies why some people flourish: their character strengths, gratitude and sense of purpose. Which field is this?",
+   "right": "Positive psychology",
+   "wrong": [
+    [
+     "Clinical psychology, which diagnoses and treats disorders",
+     "This studies strengths, not disorders."
+    ],
+    [
+     "Psychoanalysis",
+     "Not about unconscious conflict."
+    ],
+    [
+     "Behavioral therapy",
+     "Not a treatment."
+    ]
+   ],
+   "exp": "Positive psychology studies what makes life fulfilling."
+  }
+ ],
+ "Gratitude": [
+  {
+   "q": "For 8 weeks, one group writes down three good things each night and another writes about daily events. The first group reports more well-being. What does this support?",
+   "right": "Expressing gratitude raises well-being",
+   "wrong": [
+    [
+     "Writing about any daily event improves mood just as much",
+     "The comparison group did that and gained less."
+    ],
+    [
+     "Gratitude causes depression",
+     "The result is the opposite."
+    ],
+    [
+     "Well-being is purely genetic",
+     "A change in habit made a difference."
+    ]
+   ],
+   "exp": "Regularly noticing the good is linked with greater well-being."
+  }
+ ],
+ "Just-world phenomenon": [
+  {
+   "q": "After a flood, some people say the victims \"should have known better than to live there.\" Which concept best explains this reaction?",
+   "right": "The just-world phenomenon",
+   "wrong": [
+    [
+     "Cognitive dissonance about their own choices",
+     "They aren't resolving a conflict between their own beliefs."
+    ],
+    [
+     "Belief perseverance",
+     "That is clinging to a belief after it's disproven."
+    ],
+    [
+     "Hindsight bias only",
+     "The key idea is that victims deserved it."
+    ]
+   ],
+   "exp": "Believing the world is fair leads people to blame victims."
+  }
+ ],
+ "Seasonal affective disorder (SAD)": [
+  {
+   "q": "Every November, Jo starts sleeping 11 hours, craves pasta and loses interest in friends; by April she feels fine. Which diagnosis fits best?",
+   "right": "Seasonal affective disorder",
+   "wrong": [
+    [
+     "Bipolar II, since her mood rises in spring",
+     "Feeling normal in spring isn't hypomania."
+    ],
+    [
+     "Persistent depressive disorder",
+     "That lasts 2+ years without a break."
+    ],
+    [
+     "GAD",
+     "Her problem is low mood, not worry."
+    ]
+   ],
+   "exp": "Depressive episodes tied to the season (usually fall or winter) = SAD."
+  }
+ ],
+ "Learning disability": [
+  {
+   "q": "Sam scores above average on an IQ test and does well in math, but he reads far below grade level despite good teaching. Which diagnosis fits best?",
+   "right": "A learning disability",
+   "wrong": [
+    [
+     "An intellectual disability affecting all areas",
+     "His overall intelligence is above average."
+    ],
+    [
+     "Dementia",
+     "That is a decline, not a lifelong pattern."
+    ],
+    [
+     "ADHD",
+     "Nothing here is about attention or hyperactivity."
+    ]
+   ],
+   "exp": "A learning disability is trouble in one area despite average or better intelligence."
+  }
+ ],
+ "Intellectual disability": [
+  {
+   "q": "From early childhood, Ana has had trouble learning, reasoning and handling daily tasks like counting change, well below others her age. Which diagnosis fits best?",
+   "right": "An intellectual disability",
+   "wrong": [
+    [
+     "A learning disability limited to math",
+     "Her problems cross many areas, including everyday life."
+    ],
+    [
+     "Dementia",
+     "Hers started in childhood, not as a decline."
+    ],
+    [
+     "Autism spectrum disorder",
+     "The problem described is general thinking ability."
+    ]
+   ],
+   "exp": "Below-typical thinking and adaptive behavior from childhood = intellectual disability."
+  }
+ ],
+ "Neurocognitive disorders": [
+  {
+   "q": "Which case is a neurocognitive disorder rather than a neurodevelopmental one?",
+   "right": "An adult declines after a brain disease",
+   "wrong": [
+    [
+     "A 7-year-old has always had trouble learning to read",
+     "That begins in childhood: neurodevelopmental."
+    ],
+    [
+     "A 5-year-old avoids eye contact",
+     "That suggests autism, a neurodevelopmental disorder."
+    ],
+    [
+     "A 9-year-old can't sit still",
+     "That suggests ADHD."
+    ]
+   ],
+   "exp": "Neurocognitive = a decline caused by a medical disease; neurodevelopmental = starts in childhood."
+  }
+ ],
+ "Dementia": [
+  {
+   "q": "Over two years, Mr. Ruiz forgets recent conversations and now also gets lost on familiar streets. Which diagnosis fits best?",
+   "right": "Dementia",
+   "wrong": [
+    [
+     "Dissociative amnesia after a trauma",
+     "No trauma, and his losses grow steadily."
+    ],
+    [
+     "Intellectual disability",
+     "That begins in childhood."
+    ],
+    [
+     "Illness anxiety disorder",
+     "That is fear of disease."
+    ]
+   ],
+   "exp": "Memory loss plus at least one other lost ability = dementia."
+  }
+ ],
+ "Depersonalization disorder": [
+  {
+   "q": "Kai often feels as if he is watching himself from outside his body, like in a dream, but he knows it isn't really happening. Which disorder fits best?",
+   "right": "Depersonalization disorder",
+   "wrong": [
+    [
+     "Schizophrenia, since he senses something unreal",
+     "He knows it isn't real, so he hasn't lost touch with reality."
+    ],
+    [
+     "DID",
+     "He has no separate identities."
+    ],
+    [
+     "A fugue state",
+     "He isn't traveling with no sense of who he is."
+    ]
+   ],
+   "exp": "Detachment from oneself with reality testing intact = depersonalization."
+  }
+ ],
+ "Somatic symptom and related disorders": [
+  {
+   "q": "Which disorder belongs with the somatic symptom disorders?",
+   "right": "Illness anxiety disorder",
+   "wrong": [
+    [
+     "Dissociative identity disorder (DID)",
+     "That is a dissociative disorder."
+    ],
+    [
+     "Generalized anxiety disorder",
+     "That is an anxiety disorder about many things."
+    ],
+    [
+     "Bulimia nervosa",
+     "That is an eating disorder."
+    ]
+   ],
+   "exp": "Somatic symptom disorders center on the body and health."
+  }
+ ],
+ "Illness anxiety disorder": [
+  {
+   "q": "Dana has no real symptoms, yet she is sure a mild headache means a brain tumor. Normal scans don't reassure her, and she searches symptoms online for hours. Which diagnosis fits best?",
+   "right": "Illness anxiety disorder",
+   "wrong": [
+    [
+     "Somatic symptom disorder, as with constant pain",
+     "She has few real symptoms; her focus is fear of a disease."
+    ],
+    [
+     "Panic disorder",
+     "She doesn't have sudden attacks."
+    ],
+    [
+     "Body dysmorphic disorder",
+     "That is about an imagined flaw in looks."
+    ]
+   ],
+   "exp": "Fear of having a serious illness despite reassurance = illness anxiety disorder."
+  }
+ ],
+ "Somatic symptom disorder": [
+  {
+   "q": "Luis has real, severe back pain that doctors can't trace to any medical cause, and worrying about it keeps him from working. Which diagnosis fits best?",
+   "right": "Somatic symptom disorder",
+   "wrong": [
+    [
+     "Illness anxiety disorder, a fear of disease",
+     "His focus is distressing symptoms he really has."
+    ],
+    [
+     "Conversion to a fugue state",
+     "Not dissociation."
+    ],
+    [
+     "Malingering for pay",
+     "Nothing suggests he is faking."
+    ]
+   ],
+   "exp": "Real distressing symptoms without a medical cause = somatic symptom disorder."
+  }
+ ],
+ "Psychiatrist": [
+  {
+   "q": "A patient with schizophrenia needs an antipsychotic. Which professional can prescribe it?",
+   "right": "A psychiatrist",
+   "wrong": [
+    [
+     "A clinical psychologist with a Ph.D. or Psy.D.",
+     "Psychologists do therapy; they generally don't prescribe."
+    ],
+    [
+     "A counselor",
+     "Counselors don't prescribe."
+    ],
+    [
+     "A social worker",
+     "Social workers don't prescribe."
+    ]
+   ],
+   "exp": "Psychiatrists are medical doctors."
+  }
+ ],
+ "Clinical psychologist": [
+  {
+   "q": "Which professional is most likely to give a client a diagnostic test and then provide therapy, but not medication?",
+   "right": "A clinical psychologist",
+   "wrong": [
+    [
+     "A psychiatrist, the medical doctor in the group",
+     "Psychiatrists can prescribe; the question rules that out."
+    ],
+    [
+     "A career counselor",
+     "That focuses on jobs, not diagnosis."
+    ],
+    [
+     "A pharmacist",
+     "Not a therapist."
+    ]
+   ],
+   "exp": "Clinical psychologists assess, diagnose and treat with therapy."
+  }
+ ],
+ "Counselor": [
+  {
+   "q": "A high school student wants help choosing a college major and handling stress about applications. Which professional fits best?",
+   "right": "A school counselor",
+   "wrong": [
+    [
+     "A psychiatrist who can prescribe medication",
+     "No medication is needed for this."
+    ],
+    [
+     "A neurologist",
+     "That treats nerve diseases."
+    ],
+    [
+     "A research psychologist",
+     "They study, not counsel."
+    ]
+   ],
+   "exp": "Counselors help with a specific area such as school or careers."
+  }
+ ],
+ "Social worker": [
+  {
+   "q": "A family that just lost its home needs help finding housing, food aid and a support group nearby. Which professional fits best?",
+   "right": "A social worker",
+   "wrong": [
+    [
+     "A psychiatrist who can adjust medication",
+     "This is about community support, not medication."
+    ],
+    [
+     "A psychometrician",
+     "That builds tests."
+    ],
+    [
+     "A surgeon",
+     "Not a medical problem."
+    ]
+   ],
+   "exp": "Social workers help people within their community and context."
+  }
+ ],
+ "Light therapy (phototherapy)": [
+  {
+   "q": "Jo's depression returns every winter. Besides medication, which treatment targets this pattern most directly?",
+   "right": "Daily bright light therapy",
+   "wrong": [
+    [
+     "Electroconvulsive therapy for severe cases",
+     "ECT is for extreme depression, not the first step for seasonal mood."
+    ],
+    [
+     "A lobotomy",
+     "That is historical and drastic."
+    ],
+    [
+     "Aversion therapy",
+     "That pairs a habit with discomfort."
+    ]
+   ],
+   "exp": "Light therapy is used for seasonal affective disorder."
+  }
+ ],
+ "Family therapy": [
+  {
+   "q": "A teen's anger flares mainly at home. The therapist meets with the parents and siblings together to change how they talk to one another. What is this?",
+   "right": "Family therapy",
+   "wrong": [
+    [
+     "Group therapy with strangers who share a problem",
+     "The members here are one family."
+    ],
+    [
+     "Psychoanalysis",
+     "No free association or dream work."
+    ],
+    [
+     "Token economy",
+     "No tokens or rewards."
+    ]
+   ],
+   "exp": "Family therapy works on relationships within the family."
+  }
+ ],
+ "Sociocultural therapy": [
+  {
+   "q": "A therapist asks an immigrant client how her symptoms are viewed in her culture and how her family expects her to cope. Which approach is this?",
+   "right": "Sociocultural therapy",
+   "wrong": [
+    [
+     "Cognitive therapy that targets distorted thoughts",
+     "The focus is culture and family context."
+    ],
+    [
+     "Behavior therapy",
+     "No conditioning."
+    ],
+    [
+     "Biomedical therapy",
+     "No medication or brain treatment."
+    ]
+   ],
+   "exp": "Sociocultural therapy looks at symptoms in the context of culture and family."
+  }
  ]
 }

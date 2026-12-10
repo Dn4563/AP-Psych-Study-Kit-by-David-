@@ -1,0 +1,139 @@
+{
+ "decks": {
+  "Health Psychology": {
+   "Well-being": [
+    [
+     "Positive psychology",
+     "The scientific study of human strengths and what makes life fulfilling, rather than only what goes wrong.",
+     "Study what goes right."
+    ],
+    [
+     "Gratitude",
+     "Noticing and appreciating the good in your life. People who express it regularly, along with close relationships and a sense of purpose, report greater well-being.",
+     ""
+    ]
+   ]
+  },
+  "Intro to Psychological Disorders": {
+   "Judging others": [
+    [
+     "Just-world phenomenon",
+     "The belief that the world is fair, so people get what they deserve. It leads to blaming victims, such as assuming people in poverty caused their own situation.",
+     "\"They must have deserved it.\""
+    ]
+   ]
+  },
+  "Depressive & Bipolar Disorders": {
+   "Depressive disorders": [
+    [
+     "Seasonal affective disorder (SAD)",
+     "Depressive episodes that return at the same time of year, usually fall or winter. Signs include oversleeping, craving carbohydrates and weight gain.",
+     "SAD in the dark months."
+    ]
+   ]
+  },
+  "Neurodevelopmental Disorders": {
+   "Neurodevelopmental disorders": [
+    [
+     "Learning disability",
+     "Trouble processing information in one area, such as reading, writing or math, in a person with average or above-average intelligence.",
+     "Smart overall, stuck in one skill."
+    ],
+    [
+     "Intellectual disability",
+     "Thinking ability well below what is typical for one's age, with trouble learning, reasoning, planning and handling everyday life (adaptive behavior).",
+     ""
+    ]
+   ],
+   "Neurocognitive disorders": [
+    [
+     "Neurocognitive disorders",
+     "Disorders in which mental abilities decline because of a medical disease or brain condition, rather than starting in childhood.",
+     ""
+    ],
+    [
+     "Dementia",
+     "A decline in memory plus at least one other thinking ability. Signs: trouble finding words, confusion, getting lost, difficulty planning.",
+     "Memory + one more."
+    ]
+   ]
+  },
+  "Dissociative Disorders": {
+   "Dissociative disorders": [
+    [
+     "Depersonalization disorder",
+     "Repeated episodes of feeling detached from yourself, as if watching yourself from outside or living in a dream, while knowing it isn't real.",
+     "De-person = outside your own person."
+    ]
+   ]
+  },
+  "Treatment": {
+   "Who treats disorders": [
+    [
+     "Psychiatrist",
+     "A medical doctor (M.D.) who specializes in mental illness and can prescribe medication.",
+     "Psychiatrist = M.D. = prescriptions."
+    ],
+    [
+     "Clinical psychologist",
+     "Researches, assesses, diagnoses and treats mental illness with therapy; usually has a Ph.D. or Psy.D. (at least a master's plus supervised training).",
+     ""
+    ],
+    [
+     "Counselor",
+     "A trained professional who helps with a specific area of life, such as school, careers, substance abuse, marriage or family.",
+     ""
+    ],
+    [
+     "Social worker",
+     "A trained professional who works with individuals, families and groups within their community and connects them to support.",
+     ""
+    ]
+   ],
+   "Brain treatments": [
+    [
+     "Light therapy (phototherapy)",
+     "Regular sessions in front of a bright light to treat depression, especially seasonal affective disorder. Your review sheet says ultraviolet or infrared light; most sources describe bright white light with UV filtered out (VERIFY with your teacher).",
+     ""
+    ]
+   ],
+   "Modes of therapy": [
+    [
+     "Family therapy",
+     "Therapy that treats the family as a whole, working to improve how its members communicate and relate.",
+     ""
+    ],
+    [
+     "Sociocultural therapy",
+     "Therapy that looks at a client's symptoms in the context of their culture and family background.",
+     ""
+    ]
+   ]
+  }
+ },
+ "new": [
+  {
+   "name": "Somatic Symptom Disorders",
+   "sub": "Body symptoms or health fears that medicine can't explain: illness anxiety disorder and somatic symptom disorder.",
+   "sections": {
+    "Somatic symptom disorders": [
+     [
+      "Somatic symptom and related disorders",
+      "Disorders with physical complaints or worries about the body that medical findings don't explain (older name: somatoform disorders).",
+      "Soma = body."
+     ],
+     [
+      "Illness anxiety disorder",
+      "Constant fear of having or getting a serious disease, even with few or mild symptoms; doctors' reassurance doesn't help. Formerly called hypochondriasis.",
+      "Fear of the illness."
+     ],
+     [
+      "Somatic symptom disorder",
+      "Real, distressing body symptoms such as pain, with no medical condition that explains them, and so much worry about them that daily life suffers.",
+      "Focus on the symptom."
+     ]
+    ]
+   }
+  }
+ ]
+}

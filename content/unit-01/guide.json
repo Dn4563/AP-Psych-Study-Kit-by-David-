@@ -343,7 +343,9 @@
     "Kinesthesis: where your body parts are, from muscles and joints",
     "Gate control theory: the spinal cord can block pain signals",
     "Circadian rhythm: the body's 24-hour clock",
-    "Withdrawal: distress after stopping an addictive drug"
+    "Withdrawal: distress after stopping an addictive drug",
+    "Relative motion: while moving, near things race backward, far things move with you",
+    "Perceptual constancy: size, shape, color stay the same as the retinal image changes"
    ]
   },
   {
@@ -389,6 +391,14 @@
     [
      "Binocular cues: two eyes, close up",
      "Monocular cues: one eye, far away"
+    ],
+    [
+     "Binocular: retinal disparity, convergence",
+     "Monocular: relative size, height, motion; interposition; linear perspective"
+    ],
+    [
+     "Gestalt: proximity, similarity, closure",
+     "Gestalt: continuity, symmetry, connectedness, figure-ground"
     ]
    ]
   },

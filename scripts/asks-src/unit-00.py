@@ -738,3 +738,27 @@ A += [
  [("The p-value, which tells how likely the result was due to chance", "That shows whether an effect exists."), ("The mode", "Not related."), ("The sample", "Not a measure.")],
  "Effect size measures the strength of the relationship."),
 ]
+
+# ---- Added Dec 10 from the official midterm review (cards in content/unit-00/cards-extra.json)
+A += [
+("Basic research", "A psychologist studies how rats form memories of a maze, only to understand memory better, with no product or treatment in mind. What kind of research is this?",
+ "Basic research",
+ [("Applied research aimed at fixing a real problem", "Nothing here is meant to solve a practical problem yet."), ("A longitudinal study", "That is about following the same people over time."), ("Psychometrics", "That is measuring traits with numbers.")],
+ "Basic research adds to knowledge without a practical goal."),
+("Applied research", "A school district hires a psychologist to find out which of two reading programs helps struggling third graders most. What kind of research is this?",
+ "Applied research",
+ [("Basic research, since it adds to what we know", "It is aimed at solving a real-world problem."), ("A case study", "Many students are compared, not one person in depth."), ("A cross-sectional study", "It compares programs, not ages.")],
+ "Applied research is done to solve a practical problem."),
+("Psychometrics", "A team builds a 40-item anxiety questionnaire and checks that each person's score stays similar when retested. Which field are they working in?",
+ "Psychometrics",
+ [("Naturalistic observation of behavior in real settings", "They are building a measurement tool, not watching people."), ("Neuroplasticity", "That is the brain changing."), ("Applied ethics", "Not about ethics rules.")],
+ "Psychometrics assigns numbers to psychological traits and checks the measures."),
+("Cross-sectional study", "To see how memory changes with age, a researcher tests 100 people aged 20, 100 aged 50 and 100 aged 80, all in the same month. What design is this?",
+ "Cross-sectional",
+ [("Longitudinal, because it looks at how people age", "Different people at one time, not the same people over years."), ("Experimental", "Age can't be randomly assigned."), ("A case study", "Hundreds of people, not one in depth.")],
+ "Different age groups measured at one point in time = cross-sectional."),
+("Longitudinal study", "A cross-sectional study finds 80-year-olds score lower on a reasoning test than 20-year-olds, but the older group also had less schooling. Which design would best rule that out?",
+ "Follow the same people for decades",
+ [("Test even more age groups in the same year", "Different generations would still differ in schooling."), ("Interview one 80-year-old in depth", "A case study can't show an age trend."), ("Survey only 20-year-olds", "That removes the age comparison.")],
+ "A longitudinal study follows the same people, so generation differences can't explain the change."),
+]

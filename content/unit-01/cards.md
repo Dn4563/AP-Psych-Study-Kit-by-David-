@@ -251,7 +251,7 @@
 
 ## Gestalt
 
-> Gestalt means the brain organizes parts into a whole. It groups things that are close (proximity) or alike (similarity), fills in gaps (closure), and separates a figure from its background (figure-ground).
+> Gestalt means the brain organizes parts into a whole. It groups things that are close (proximity), alike (similarity), linked (connectedness) or mirror images (symmetry), sees smooth lines (continuity), fills in gaps (closure), and separates a figure from its background (figure-ground).
 
 | Term | Definition | Hook |
 |---|---|---|
@@ -260,10 +260,13 @@
 | Similarity | Grouping objects that look alike. |  |
 | Closure | Filling in gaps to see a complete, closed shape. |  |
 | Figure-ground | Organizing what you see into objects (figures) that stand out from their surroundings (ground). |  |
+| Continuity | Seeing smooth, unbroken lines and patterns rather than sudden breaks, even where lines cross. | Lines keep going. |
+| Symmetry | Grouping shapes that mirror each other around a center line into one figure. | Mirror halves = one shape. |
+| Connectedness | Grouping things that are physically linked, such as dots joined by a line, into one unit. | Linked = grouped. |
 
 ## Depth
 
-> Depth perception uses binocular cues, which need both eyes (retinal disparity), and monocular cues, which work with one eye: relative size, interposition, linear perspective and relative clarity.
+> Depth perception uses binocular cues, which need both eyes (retinal disparity, convergence), and monocular cues, which work with one eye: relative size, interposition, relative height, relative motion, linear perspective and relative clarity. Perceptual constancy keeps objects looking the same as the image on your retina changes.
 
 | Term | Definition | Hook |
 |---|---|---|
@@ -275,6 +278,10 @@
 | Interposition | Monocular cue: an object that blocks part of another is seen as closer. |  |
 | Linear perspective | Monocular cue: parallel lines seem to converge in the distance (train tracks). |  |
 | Relative clarity | Monocular cue: sharp, clear objects seem closer; hazy ones seem farther away. |  |
+| Convergence | Binocular cue: the eyes turn inward to look at a near object; the more they turn in, the closer it seems. | Cross-eyed = close. |
+| Relative height | Monocular cue: objects higher in your field of view seem farther away. |  |
+| Relative motion | Monocular cue: when you move while looking at a fixed point, things nearer than that point seem to move quickly the opposite way, and things beyond it seem to move with you. | Car window: the fence zips back, the moon follows you. |
+| Perceptual constancy | Seeing an object's size, shape, brightness and color as unchanged even though the image on the retina changes. | A door still looks rectangular as it swings open. |
 
 # Deck 6: Hearing, Smell, Taste, Touch & more
 

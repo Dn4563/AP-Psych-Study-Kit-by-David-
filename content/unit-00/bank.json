@@ -52,16 +52,16 @@
      "topic": "Unit 0: Perspectives",
      "stem": "Two psychologists study the same teenager's anxiety. One looks at how the teen's thoughts about failing a test make the anxiety worse; the other looks at how praise and punishment from parents shaped it. Which pair of perspectives are they using?",
      "options": [
-      "Cognitive, then behavioral",
       "Psychodynamic, then humanistic",
+      "Cognitive, then behavioral",
       "Behavioral, then cognitive",
       "Biological, then sociocultural"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Interpreting thoughts is the cognitive perspective; learning through reinforcement is behavioral.",
      "why": [
-      "",
       "Thoughts = cognitive; rewards and punishments = behavioral.",
+      "",
       "Reversed.",
       "Neither is about brain chemistry or culture."
      ]
@@ -72,16 +72,16 @@
      "topic": "Unit 0: Perspectives",
      "stem": "A researcher argues that fear of snakes is common because ancestors who avoided snakes were more likely to survive and pass on their genes. Which perspective is this?",
      "options": [
-      "Biological",
       "Evolutionary",
+      "Biological",
       "Behavioral",
       "Psychodynamic"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Explaining a behavior by its survival value is the evolutionary perspective.",
      "why": [
-      "The argument is about natural selection, not brain structures.",
       "",
+      "The argument is about natural selection, not brain structures.",
       "Not about learning through consequences.",
       "Not about unconscious conflict."
      ]
@@ -112,17 +112,17 @@
      "topic": "Unit 0: Research Methods",
      "stem": "What is the dependent variable in the music study?",
      "options": [
+      "Words recalled an hour later",
       "Studying in silence or with music",
       "The basketball practice",
-      "Words recalled an hour later",
       "The 60 volunteers"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "The DV is what's measured: number of words recalled.",
      "why": [
+      "",
       "That's what the researchers changed: the independent variable.",
       "That's a possible confounding variable.",
-      "",
       "That's the sample."
      ],
      "src": "R1"
@@ -133,16 +133,16 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Which is the BEST reason the researchers can't conclude that music with lyrics CAUSED lower recall?",
      "options": [
-      "Gym noise is a confounding variable",
       "The study is correlational, not an experiment",
+      "Gym noise is a confounding variable",
       "The sample is too large",
       "Recall wasn't operationally defined"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "The noisy room affected only the music group, so it could explain the difference.",
      "why": [
-      "",
       "Random assignment and a manipulated IV make it an experiment.",
+      "",
       "60 is not too large.",
       "It was: words recalled."
      ],
@@ -156,16 +156,16 @@
      "options": [
       "To make the sample represent all students",
       "To create a placebo effect",
-      "To spread out differences between people",
-      "To guarantee the results are significant"
+      "To guarantee the results are significant",
+      "To spread out differences between people"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "Random assignment balances participant differences across groups, so the IV is the main difference.",
      "why": [
       "That's random sampling, not assignment.",
       "Not related.",
-      "",
-      "It doesn't guarantee that."
+      "It doesn't guarantee that.",
+      ""
      ],
      "src": "R1"
     },
@@ -175,17 +175,17 @@
      "topic": "Unit 0: Research Methods",
      "stem": "Which conclusion about the phone study is BEST supported?",
      "options": [
+      "More phone time goes with less sleep",
       "Using a phone late at night causes less sleep",
       "Phone use and sleep are unrelated",
-      "More phone time goes with less sleep",
       "More phone time goes with more sleep"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "A negative correlation: as one goes up, the other tends to go down. It doesn't show cause.",
      "why": [
+      "",
       "Correlation does not equal causation.",
       "r = −0.45 is a moderate relationship.",
-      "",
       "The correlation is negative."
      ],
      "src": "R2"
@@ -197,17 +197,17 @@
      "stem": "Which correlation would show a STRONGER relationship than r = −0.45?",
      "options": [
       "r = +0.30 (positive)",
-      "r = −0.80",
       "r = 0.00",
-      "r = −0.20"
+      "r = −0.20",
+      "r = −0.80"
      ],
-     "ans": 1,
+     "ans": 3,
      "exp": "The closer to ±1, the stronger; −0.80 is stronger than −0.45.",
      "why": [
       "Strength is about distance from 0, not the sign.",
-      "",
       "No relationship.",
-      "Closer to 0, so weaker."
+      "Closer to 0, so weaker.",
+      ""
      ],
      "src": "R2"
     },
@@ -217,18 +217,18 @@
      "topic": "Unit 0: Research Methods",
      "stem": "After a team loses, a fan says, \"I knew all along they'd lose.\" A week earlier he'd predicted a win. This is:",
      "options": [
-      "Hindsight bias",
       "Overconfidence",
       "The Barnum effect",
-      "The gambler's fallacy"
+      "The gambler's fallacy",
+      "Hindsight bias"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Hindsight bias is the 'I knew it all along' feeling after an outcome is known.",
      "why": [
-      "",
       "He's rewriting what he 'knew' after the fact.",
       "That's accepting vague descriptions.",
-      "That's about chance outcomes evening out."
+      "That's about chance outcomes evening out.",
+      ""
      ]
     },
     {
@@ -277,18 +277,18 @@
      "topic": "Unit 0: Statistics",
      "stem": "Which measure of central tendency is MOST affected by the score of 4?",
      "options": [
+      "The mean",
       "The median",
       "The mode",
-      "None of them",
-      "The mean"
+      "None of them"
      ],
-     "ans": 3,
+     "ans": 0,
      "exp": "The mean uses every value, so the outlier (4) pulls it down; the median and mode stay put.",
      "why": [
+      "",
       "The median is the middle score; one outlier barely moves it.",
       "The mode is 17 either way.",
-      "The mean is pulled down.",
-      ""
+      "The mean is pulled down."
      ],
      "src": "R3"
     },
@@ -320,17 +320,17 @@
      "stem": "IQ scores are normally distributed with a mean of 100 and a standard deviation of 15. About what percent of people score between 85 and 115?",
      "options": [
       "About 95% of scores",
+      "About 68%",
       "About 50%",
-      "About 34%",
-      "About 68%"
+      "About 34%"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "About 68% fall within one standard deviation of the mean.",
      "why": [
       "95% is within two standard deviations, 70 to 130.",
+      "",
       "Too low.",
-      "That's only one side.",
-      ""
+      "That's only one side."
      ]
     },
     {
@@ -341,16 +341,76 @@
      "options": [
       "The difference matters in everyday life",
       "There's a 2% chance the hypothesis is true",
-      "The study must be replicated twice",
-      "The difference is unlikely to be chance"
+      "The difference is unlikely to be chance",
+      "The study must be replicated twice"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "p < .05 means a result this large would rarely happen by chance: statistically significant.",
      "why": [
       "That's effect size, not significance.",
       "Not what p means.",
-      "Not what p means.",
+      "",
+      "Not what p means."
+     ]
+    },
+    {
+     "id": "MB-00-16",
+     "type": "mcq",
+     "topic": "Unit 0: Research",
+     "stem": "A researcher wants to know whether vocabulary grows or shrinks across adulthood. She tests the same 300 adults every five years from age 25 to 65. What is the main advantage of this design over testing 25- to 65-year-olds all in one year?",
+     "options": [
+      "It is faster and cheaper to run than one round of testing",
+      "It can show that age causes the change",
+      "No participants will drop out",
+      "Generation differences can't explain the change"
+     ],
+     "ans": 3,
+     "exp": "A longitudinal study follows the same people, so cohort differences (schooling, era) don't confound age.",
+     "why": [
+      "It takes 40 years; that's its main drawback.",
+      "Age still isn't randomly assigned, so it's not an experiment.",
+      "Dropout is a known weakness of this design.",
       ""
+     ]
+    },
+    {
+     "id": "MB-00-17",
+     "type": "mcq",
+     "topic": "Unit 0: Research",
+     "stem": "Which study is basic research rather than applied research?",
+     "options": [
+      "Testing whether a phone app lowers teen test anxiety",
+      "Finding which of two training plans reduces nurse burnout",
+      "Measuring how fast neurons in sea slugs adapt",
+      "Designing a better hiring test for a company"
+     ],
+     "ans": 2,
+     "exp": "Basic research builds knowledge with no practical goal in mind.",
+     "why": [
+      "That aims to solve a practical problem.",
+      "That aims to solve a practical problem.",
+      "",
+      "That is applied, and also psychometrics."
+     ]
+    },
+    {
+     "id": "MB-00-18",
+     "type": "mcq",
+     "topic": "Unit 0: Research",
+     "stem": "A psychologist checks that a new self-esteem test gives similar scores when people retake it a week later and that scores match other self-esteem measures. Which area of psychology is this?",
+     "options": [
+      "Naturalistic observation",
+      "Applied behavior analysis",
+      "Psychometrics",
+      "A double-blind experiment"
+     ],
+     "ans": 2,
+     "exp": "Psychometrics is assigning numbers to psychological traits and checking those measures.",
+     "why": [
+      "Nobody is being watched in a natural setting.",
+      "No behavior is being changed with consequences.",
+      "",
+      "No treatment groups are compared."
      ]
     }
    ]

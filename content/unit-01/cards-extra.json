@@ -1,0 +1,45 @@
+{
+ "decks": {
+  "Vision": {
+   "Gestalt": [
+    [
+     "Continuity",
+     "Seeing smooth, unbroken lines and patterns rather than sudden breaks, even where lines cross.",
+     "Lines keep going."
+    ],
+    [
+     "Symmetry",
+     "Grouping shapes that mirror each other around a center line into one figure.",
+     "Mirror halves = one shape."
+    ],
+    [
+     "Connectedness",
+     "Grouping things that are physically linked, such as dots joined by a line, into one unit.",
+     "Linked = grouped."
+    ]
+   ],
+   "Depth": [
+    [
+     "Convergence",
+     "Binocular cue: the eyes turn inward to look at a near object; the more they turn in, the closer it seems.",
+     "Cross-eyed = close."
+    ],
+    [
+     "Relative height",
+     "Monocular cue: objects higher in your field of view seem farther away.",
+     ""
+    ],
+    [
+     "Relative motion",
+     "Monocular cue: when you move while looking at a fixed point, things nearer than that point seem to move quickly the opposite way, and things beyond it seem to move with you.",
+     "Car window: the fence zips back, the moon follows you."
+    ],
+    [
+     "Perceptual constancy",
+     "Seeing an object's size, shape, brightness and color as unchanged even though the image on the retina changes.",
+     "A door still looks rectangular as it swings open."
+    ]
+   ]
+  }
+ }
+}

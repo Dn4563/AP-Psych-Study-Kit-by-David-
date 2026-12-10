@@ -61,6 +61,15 @@
 | Problem-focused coping | Solving the problem: dealing with the stressor itself by identifying the problem, generating solutions, evaluating options, and taking action. It tackles the root cause of the stress, not just the feelings, and works best when the stressor can be changed or controlled. | Problem-focused = fix the problem. |
 | Emotion-focused coping | Focusing on your emotional response: how you feel about the stressor, not changing the stressor itself. The goal is to regulate negative emotions or tolerate the stressor's impact. Used when the stressor seems uncontrollable or problem-focused coping isn't working. | Emotion-focused = fix the feeling. |
 
+## Well-being
+
+> Positive psychology studies what makes life go well: gratitude, close relationships and a sense of purpose are linked with greater well-being.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Positive psychology | The scientific study of human strengths and what makes life fulfilling, rather than only what goes wrong. | Study what goes right. |
+| Gratitude | Noticing and appreciating the good in your life. People who express it regularly, along with close relationships and a sense of purpose, report greater well-being. |  |
+
 # Deck 2: Intro to Psychological Disorders
 
 > When something counts as a disorder (the 3 Ds), the DSM-5, how each approach explains disorders, and intern syndrome.
@@ -98,6 +107,14 @@
 | Term | Definition | Hook |
 |---|---|---|
 | Intern syndrome | A condition often reported by medical students, who believe they are experiencing the symptoms of the disease they are studying. Your slide's rule: don't diagnose yourself or others; you are not qualified. |  |
+
+## Judging others
+
+> The just-world phenomenon is the belief that people get what they deserve. It leads people to blame victims, including people with disorders.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Just-world phenomenon | The belief that the world is fair, so people get what they deserve. It leads to blaming victims, such as assuming people in poverty caused their own situation. | "They must have deserved it." |
 
 # Deck 3: Anxiety Disorders
 
@@ -176,6 +193,7 @@
 | Symptoms of major depressive disorder | Feeling sad and helpless nearly every day; loss of interest in favorite activities; significant weight loss or gain; changes in sleep (insomnia or hypersomnia); difficulty concentrating or thinking; feelings of worthlessness; fatigue or low energy; thoughts of death or suicide (seeking help is important). |  |
 | Persistent depressive disorder | Symptoms of depression present for most of the day on most days for two years or more. No manic episodes (then it would most likely be bipolar disorder), and not due to drug use. | Persistent = 2 years. |
 | Causes of depressive disorders | Genetic: family histories and twin studies show a genetic component. Biological: imbalances in serotonin, dopamine, and norepinephrine; hormonal imbalances; medical conditions like chronic pain. Environmental: high stress from job loss, death of a loved one, financial or relationship problems; childhood trauma, social isolation, poverty. |  |
+| Seasonal affective disorder (SAD) | Depressive episodes that return at the same time of year, usually fall or winter. Signs include oversleeping, craving carbohydrates and weight gain. | SAD in the dark months. |
 
 ## Bipolar disorders
 
@@ -205,6 +223,8 @@
 | Causes of neurodevelopmental disorders | Not usually a single cause: a combination of genetic/biological and environmental factors. Environmental factors include exposure to teratogens like alcohol, tobacco, and other toxins; low birth weight; and maternal stress, trauma, and illness. |  |
 | High heritability | ADHD and ASD both tend to run in families, which suggests a strong genetic component. |  |
 | Teratogens | Harmful substances a baby is exposed to before birth, like alcohol, tobacco, and other toxins. |  |
+| Learning disability | Trouble processing information in one area, such as reading, writing or math, in a person with average or above-average intelligence. | Smart overall, stuck in one skill. |
+| Intellectual disability | Thinking ability well below what is typical for one's age, with trouble learning, reasoning, planning and handling everyday life (adaptive behavior). |  |
 
 ## ADHD
 
@@ -230,6 +250,15 @@
 | Why "spectrum"? | Symptoms of ASD range from mild to severe. |  |
 | ASD statistics | About 1 in 31 (3.2%) children aged 8 have been identified with ASD (CDC ADDM Network). ASD is over 3 times more common among boys than girls. |  |
 
+## Neurocognitive disorders
+
+> Neurocognitive disorders are a decline in thinking caused by a medical disease. Dementia means memory loss plus at least one other lost ability.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Neurocognitive disorders | Disorders in which mental abilities decline because of a medical disease or brain condition, rather than starting in childhood. |  |
+| Dementia | A decline in memory plus at least one other thinking ability. Signs: trouble finding words, confusion, getting lost, difficulty planning. | Memory + one more. |
+
 # Deck 6: Dissociative Disorders
 
 > Dissociative amnesia, fugue states, and dissociative identity disorder.
@@ -243,6 +272,7 @@
 | Dissociative disorders | Disorders involving a loss of connection between thoughts, memories, feelings, surroundings, behavior, and identity. They include escaping from reality in ways that are not wanted and not healthy, and cause problems managing everyday life. | Dis-associate = disconnect. |
 | Cause of dissociative disorders | The most common cause is severe trauma or major stress. |  |
 | Symptoms of dissociative disorders | Memory loss and confusion about identity; feelings of detachment; reasoning difficulties; mood changes. |  |
+| Depersonalization disorder | Repeated episodes of feeling detached from yourself, as if watching yourself from outside or living in a dream, while knowing it isn't real. | De-person = outside your own person. |
 
 ## Dissociative amnesia
 
@@ -492,13 +522,14 @@
 
 ## Brain treatments
 
-> Three treatments act on the brain directly: the lobotomy (now historical), rTMS (magnetic pulses, no seizure) and ECT (a controlled seizure for extreme depression, with memory-loss risk).
+> Some treatments act on the body directly: the lobotomy (now historical), rTMS (magnetic pulses, no seizure), ECT (a controlled seizure for extreme depression, with memory-loss risk), and light therapy for seasonal depression.
 
 | Term | Definition | Hook |
 |---|---|---|
 | Lobotomy | A psychosurgery that cuts the main neural connections leading to the frontal lobe. Rarely used today. It may calm behavior but reduces functioning and awareness and can lead to a vegetative state. |  |
 | Transcranial magnetic stimulation (rTMS) | Repeated pulses surge through a magnetic coil held near the skull; the pulses induce electrical currents that stimulate neurons and change brain activity. Used for chronic depression. Benefits: no seizures, no memory loss, and the person is awake. |  |
 | Electroconvulsive therapy (ECT) | Electrodes on one or both sides of the head pass an electric current (up to 100 volts), causing a seizure for 30–60 seconds. Used for extreme depression; reduces the risk of suicide. Drawbacks: memory loss, 40% relapse into depression within 6 months, and no one knows why it works. |  |
+| Light therapy (phototherapy) | Regular sessions in front of a bright light to treat depression, especially seasonal affective disorder. Your review sheet says ultraviolet or infrared light; most sources describe bright white light with UV filtered out (VERIFY with your teacher). |  |
 
 ## Psychotherapy basics
 
@@ -588,11 +619,38 @@
 
 ## Modes of therapy
 
-> Therapy can be individual (more personal and flexible, but expensive) or group (cheaper, and it shows people they aren't alone).
+> Therapy can be individual (more personal and flexible, but expensive) or group (cheaper, and it shows people they aren't alone). Family therapy treats the family together; sociocultural therapy looks at culture and family background.
 
 | Term | Definition | Hook |
 |---|---|---|
 | Modes of therapy | How therapy is delivered, not the type of therapy used: individual or group. |  |
 | Group therapy | A therapist works with a small group with similar problems. People see they aren't the only ones, it's cheaper, they can work on coping skills together, and it relieves isolation. |  |
 | Individual therapy | One-on-one with a therapist. Personalized, more intimate, and flexible in scheduling, but very expensive. Some disorders can't be treated well in a group, so individual therapy is preferred. |  |
+| Family therapy | Therapy that treats the family as a whole, working to improve how its members communicate and relate. |  |
+| Sociocultural therapy | Therapy that looks at a client's symptoms in the context of their culture and family background. |  |
+
+## Who treats disorders
+
+> Only psychiatrists (medical doctors) prescribe. Clinical psychologists diagnose and do therapy; counselors focus on one area of life; social workers work within the community.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Psychiatrist | A medical doctor (M.D.) who specializes in mental illness and can prescribe medication. | Psychiatrist = M.D. = prescriptions. |
+| Clinical psychologist | Researches, assesses, diagnoses and treats mental illness with therapy; usually has a Ph.D. or Psy.D. (at least a master's plus supervised training). |  |
+| Counselor | A trained professional who helps with a specific area of life, such as school, careers, substance abuse, marriage or family. |  |
+| Social worker | A trained professional who works with individuals, families and groups within their community and connects them to support. |  |
+
+# Deck 12: Somatic Symptom Disorders
+
+> Body symptoms or health fears that medicine can't explain: illness anxiety disorder and somatic symptom disorder.
+
+## Somatic symptom disorders
+
+> In somatic symptom disorders the body is the focus: illness anxiety disorder is fear of a disease, somatic symptom disorder is distress over real symptoms with no medical cause.
+
+| Term | Definition | Hook |
+|---|---|---|
+| Somatic symptom and related disorders | Disorders with physical complaints or worries about the body that medical findings don't explain (older name: somatoform disorders). | Soma = body. |
+| Illness anxiety disorder | Constant fear of having or getting a serious disease, even with few or mild symptoms; doctors' reassurance doesn't help. Formerly called hypochondriasis. | Fear of the illness. |
+| Somatic symptom disorder | Real, distressing body symptoms such as pain, with no medical condition that explains them, and so much worry about them that daily life suffers. | Focus on the symptom. |
 

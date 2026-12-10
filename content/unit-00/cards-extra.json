@@ -1,0 +1,33 @@
+{
+ "decks": {
+  "Research Methods": {
+   "Types of research": [
+    [
+     "Basic research",
+     "Research done to add to what we know, with no practical use in mind yet.",
+     "Basic = building blocks of knowledge."
+    ],
+    [
+     "Applied research",
+     "Research aimed at solving a real-world problem, such as finding a better way to teach reading.",
+     "Applied = put to use."
+    ],
+    [
+     "Psychometrics",
+     "Measuring psychological traits by assigning numbers to behaviors, thoughts and abilities, as test scores do.",
+     "Psycho + metric = measuring the mind."
+    ],
+    [
+     "Cross-sectional study",
+     "Compares people of different ages at one point in time, for example testing 20-, 40- and 60-year-olds this year.",
+     "A cross-section is one slice in time."
+    ],
+    [
+     "Longitudinal study",
+     "Follows the same people over a long time and measures them again and again.",
+     "Longitudinal = long time, same people."
+    ]
+   ]
+  }
+ }
+}

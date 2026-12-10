@@ -248,7 +248,9 @@
     "Confounding variable: anything besides the IV that could change the DV",
     "Placebo: a fake treatment, so expectations can be measured",
     "Double blind: neither participants nor researchers know who got the treatment",
-    "Meta-analysis: combining the results of many studies"
+    "Meta-analysis: combining the results of many studies",
+    "Basic research adds knowledge; applied research solves a real problem",
+    "Psychometrics: assigning numbers to traits and behaviors (tests, scales)"
    ]
   },
   {
@@ -284,6 +286,16 @@
      "Experiment",
      "Yes",
      "Confounding variables"
+    ],
+    [
+     "Cross-sectional (different ages, one time)",
+     "No",
+     "Generation differences"
+    ],
+    [
+     "Longitudinal (same people over years)",
+     "No",
+     "Slow, costly, people drop out"
     ]
    ]
   },

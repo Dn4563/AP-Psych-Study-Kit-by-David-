@@ -66,7 +66,7 @@
 
 ## Types of research
 
-> There are three kinds of research. Descriptive research describes behavior, correlational research finds relationships, and experimental research tests cause and effect. Only experiments can show cause.
+> There are three kinds of research. Descriptive research describes behavior, correlational research finds relationships, and experimental research tests cause and effect. Only experiments can show cause. Research is basic (adds knowledge) or applied (solves a problem), and age changes are studied cross-sectionally (different ages at once) or longitudinally (the same people over time).
 
 | Term | Definition | Hook |
 |---|---|---|
@@ -74,6 +74,11 @@
 | Descriptive research | Describes behaviors, often using case studies, surveys, or naturalistic observations. |  |
 | Correlational research | Associates different factors or variables: it tells us about the relationship between two variables. |  |
 | Experimental research | Manipulates variables to establish cause-and-effect relationships. Of the three types, only experiments can show cause and effect. |  |
+| Basic research | Research done to add to what we know, with no practical use in mind yet. | Basic = building blocks of knowledge. |
+| Applied research | Research aimed at solving a real-world problem, such as finding a better way to teach reading. | Applied = put to use. |
+| Psychometrics | Measuring psychological traits by assigning numbers to behaviors, thoughts and abilities, as test scores do. | Psycho + metric = measuring the mind. |
+| Cross-sectional study | Compares people of different ages at one point in time, for example testing 20-, 40- and 60-year-olds this year. | A cross-section is one slice in time. |
+| Longitudinal study | Follows the same people over a long time and measures them again and again. | Longitudinal = long time, same people. |
 
 ## Descriptive methods
 

@@ -32,16 +32,16 @@
      "options": [
       "The neuron's refractory period",
       "Reuptake",
-      "The all-or-none principle",
-      "Myelination"
+      "Myelination",
+      "The all-or-none principle"
      ],
-     "ans": 2,
+     "ans": 3,
      "exp": "A neuron either fires fully or not at all; intensity shows up as firing rate.",
      "why": [
       "The refractory period limits how often, not the size.",
       "That's about neurotransmitters returning.",
-      "",
-      "That's about speed."
+      "That's about speed.",
+      ""
      ]
     },
     {
@@ -51,16 +51,16 @@
      "stem": "In multiple sclerosis, damage to which structure slows signals along the axon?",
      "options": [
       "The dendrites of the neuron",
-      "The myelin sheath",
       "The synapse",
+      "The myelin sheath",
       "The soma"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "MS damages myelin, the fatty coating that speeds signals.",
      "why": [
       "Dendrites receive messages.",
-      "",
       "Not the axon's covering.",
+      "",
       "The cell body isn't the issue."
      ]
     },
@@ -70,18 +70,18 @@
      "topic": "Unit 1: Neurotransmitters",
      "stem": "A patient with Parkinson's-like tremors is given a drug that increases activity of the neurotransmitter most linked to movement and reward. Which neurotransmitter is targeted?",
      "options": [
-      "Dopamine",
       "Serotonin",
       "GABA",
-      "Endorphins"
+      "Endorphins",
+      "Dopamine"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "Dopamine is involved in movement and reward; too little is linked to Parkinson's.",
      "why": [
-      "",
       "Serotonin is linked to mood, sleep and appetite.",
       "Inhibitory; calms activity.",
-      "Pain relief."
+      "Pain relief.",
+      ""
      ]
     },
     {
@@ -90,16 +90,16 @@
      "topic": "Unit 1: Neurotransmitters",
      "stem": "An SSRI helps depression by:",
      "options": [
-      "Blocking the serotonin receptors on the next neuron",
       "Leaving more serotonin in the synapse",
+      "Blocking the serotonin receptors on the next neuron",
       "Increasing dopamine release",
       "Speeding up reuptake"
      ],
-     "ans": 1,
+     "ans": 0,
      "exp": "Selective serotonin reuptake inhibitors block reuptake, so serotonin stays active longer.",
      "why": [
-      "That would reduce its effect.",
       "",
+      "That would reduce its effect.",
       "Wrong neurotransmitter.",
       "It slows reuptake."
      ]
@@ -130,16 +130,16 @@
      "topic": "Unit 1: Nervous & Endocrine Systems",
      "stem": "Touching a hot stove, Ana pulls her hand back before she feels pain. This happens because:",
      "options": [
-      "A spinal reflex acts first",
       "Motor neurons send pain to the brain",
+      "A spinal reflex acts first",
       "Her endocrine system releases adrenaline",
       "Glial cells send the message"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Sensory neurons to interneurons in the spinal cord to motor neurons: the reflex happens before the pain signal reaches the brain.",
      "why": [
-      "",
       "Motor neurons carry commands out; the reflex skips the brain.",
+      "",
       "Too slow for this.",
       "Glia support neurons."
      ]
@@ -151,16 +151,16 @@
      "stem": "Why is a hormone's effect usually slower and longer-lasting than a neurotransmitter's?",
      "options": [
       "It moves directly across the synapse",
-      "It travels through the blood",
       "It's produced by glial cells",
+      "It travels through the blood",
       "It only acts during sleep"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "Hormones travel through the bloodstream; neurotransmitters cross a tiny synapse.",
      "why": [
       "That's how neurotransmitters work.",
-      "",
       "Glands produce hormones.",
+      "",
       "Not true."
      ]
     },
@@ -191,18 +191,18 @@
      "topic": "Unit 1: The Brain",
      "stem": "After an injury, a man can't form new long-term memories of events, but his old memories and personality are intact. Which structure was MOST likely damaged?",
      "options": [
-      "The hippocampus",
       "The limbic system's amygdala",
       "The thalamus",
-      "Broca's area"
+      "Broca's area",
+      "The hippocampus"
      ],
-     "ans": 0,
+     "ans": 3,
      "exp": "The hippocampus is essential for forming new explicit memories.",
      "why": [
-      "",
       "The amygdala is linked to fear and emotion.",
       "Relays sensory information.",
-      "Speech production."
+      "Speech production.",
+      ""
      ]
     },
     {
@@ -211,17 +211,17 @@
      "topic": "Unit 1: The Brain",
      "stem": "A rat with damage to its ventromedial hypothalamus keeps eating even after it's full. This suggests the VMH normally:",
      "options": [
+      "Signals fullness and stops eating",
       "Triggers hunger, so the rat eats more",
       "Controls balance",
-      "Signals fullness and stops eating",
       "Relays vision"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "VMH damage leads to overeating, so the VMH signals satiety; the LH signals hunger.",
      "why": [
+      "",
       "That's the lateral hypothalamus.",
       "That's the cerebellum.",
-      "",
       "That's the thalamus."
      ]
     },
@@ -232,17 +232,17 @@
      "stem": "A researcher wants to see which brain areas are most active while people solve math problems, moment by moment. Which method fits BEST?",
      "options": [
       "A CT scan",
+      "fMRI",
       "A lobotomy",
-      "An MRI",
-      "fMRI"
+      "An MRI"
      ],
-     "ans": 3,
+     "ans": 1,
      "exp": "fMRI tracks blood flow to show which areas are active.",
      "why": [
       "CT shows structure, not activity.",
+      "",
       "Not a research method.",
-      "Standard MRI shows structure.",
-      ""
+      "Standard MRI shows structure."
      ]
     },
     {
@@ -331,17 +331,17 @@
      "topic": "Unit 1: Hearing & Senses",
      "stem": "Rubbing a stubbed toe makes it hurt less. Which theory explains this?",
      "options": [
+      "Gate control theory",
       "Opponent-process theory",
       "Weber's law",
-      "Gate control theory",
       "Sensory adaptation"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Other touch signals 'close the gate' in the spinal cord on pain messages.",
      "why": [
+      "",
       "That's a color theory.",
       "About noticing differences.",
-      "",
       "Not about blocking pain signals."
      ]
     },
@@ -351,16 +351,16 @@
      "topic": "Unit 1: Drugs",
      "stem": "Zelotrin is BEST classified as:",
      "options": [
-      "A stimulant that acts as an agonist",
       "A depressant that acts as an antagonist",
+      "A stimulant that acts as an agonist",
       "A hallucinogen",
       "An opioid"
      ],
-     "ans": 0,
+     "ans": 1,
      "exp": "Blocking reuptake leaves more dopamine active (an agonist effect), and alertness plus a faster heart rate mark a stimulant.",
      "why": [
-      "",
       "Blocking reuptake increases dopamine's effect, and it excites the body.",
+      "",
       "No distorted perceptions.",
       "Not acting on endorphin receptors."
      ],
@@ -374,16 +374,16 @@
      "options": [
       "Withdrawal, then tolerance",
       "Addiction, then relapse",
-      "Sensitization, then tolerance",
-      "Tolerance, then withdrawal"
+      "Tolerance, then withdrawal",
+      "Sensitization, then tolerance"
      ],
-     "ans": 3,
+     "ans": 2,
      "exp": "Tolerance = needing more for the same effect; withdrawal = distress after stopping.",
      "why": [
       "Reversed.",
       "Not what's described.",
-      "The need for more is tolerance.",
-      ""
+      "",
+      "The need for more is tolerance."
      ],
      "src": "B2"
     },
@@ -394,16 +394,16 @@
      "stem": "A teenager falls asleep at 1 a.m. and struggles to wake at 6:30 for school. Which explanation fits your notes BEST?",
      "options": [
       "Teenagers need less sleep than adults do",
-      "Teens' circadian rhythm shifts later",
       "He has narcolepsy",
+      "Teens' circadian rhythm shifts later",
       "Melatonin rises earlier in teens"
      ],
-     "ans": 1,
+     "ans": 2,
      "exp": "In adolescence the circadian rhythm shifts later, so teens are 'night owls'.",
      "why": [
       "Teens need plenty of sleep; their timing shifts later.",
-      "",
       "No sudden sleep attacks are described.",
+      "",
       "It shifts later."
      ]
     },
@@ -413,17 +413,17 @@
      "topic": "Unit 1: Sleep",
      "stem": "A man snores loudly, briefly stops breathing many times a night and is exhausted all day. The most likely disorder is:",
      "options": [
+      "Sleep apnea",
       "Insomnia",
       "Narcolepsy",
-      "Sleep apnea",
       "Night terrors"
      ],
-     "ans": 2,
+     "ans": 0,
      "exp": "Repeated pauses in breathing during sleep = sleep apnea.",
      "why": [
+      "",
       "Stopping breathing points to apnea.",
       "Sudden sleep attacks.",
-      "",
       "Mostly in children; intense fear."
      ]
     },
@@ -434,17 +434,77 @@
      "stem": "Alcohol increases GABA's effects and slows the nervous system. A person who drinks heavily and also takes a benzodiazepine is at special risk because:",
      "options": [
       "Alcohol is a stimulant that cancels it out",
-      "Benzodiazepines block GABA",
       "Both are depressants and add up",
+      "Benzodiazepines block GABA",
       "Both are hallucinogens"
      ],
-     "ans": 2,
+     "ans": 1,
      "exp": "Two depressants together can slow breathing dangerously.",
      "why": [
       "Alcohol is a depressant.",
-      "They increase GABA's effect.",
       "",
+      "They increase GABA's effect.",
       "No."
+     ]
+    },
+    {
+     "id": "MB-01-22",
+     "type": "mcq",
+     "topic": "Unit 1: Vision",
+     "stem": "Looking out a train window at a hill in the distance, Ravi sees nearby poles flash past backward while a farmhouse beyond the hill seems to move along with the train. Which depth cue does this describe?",
+     "options": [
+      "Retinal disparity",
+      "Relative motion",
+      "Convergence of the eyes",
+      "Linear perspective"
+     ],
+     "ans": 1,
+     "exp": "Objects closer than the fixation point move faster and opposite; farther ones move with you.",
+     "why": [
+      "This works with one eye; it depends on movement.",
+      "",
+      "That is the eyes turning inward for near objects.",
+      "Not about parallel lines meeting."
+     ]
+    },
+    {
+     "id": "MB-01-23",
+     "type": "mcq",
+     "topic": "Unit 1: Vision",
+     "stem": "A logo shows two identical halves of a leaf that mirror each other across a center line, and viewers see one leaf rather than two pieces. Which Gestalt principle explains this?",
+     "options": [
+      "Proximity",
+      "Closure",
+      "Symmetry",
+      "Figure-ground"
+     ],
+     "ans": 2,
+     "exp": "Mirror-image parts are grouped into one figure.",
+     "why": [
+      "The halves form a whole because they mirror each other, not because they are close.",
+      "No gap is being filled.",
+      "",
+      "Not about the object versus its background."
+     ]
+    },
+    {
+     "id": "MB-01-24",
+     "type": "mcq",
+     "topic": "Unit 1: Vision",
+     "stem": "As a door swings open, the image it casts on your retina changes from a rectangle to a narrow trapezoid, yet you still see a rectangular door. Which concept explains this?",
+     "options": [
+      "Sensory adaptation",
+      "Relative size",
+      "Shape constancy",
+      "The blind spot"
+     ],
+     "ans": 2,
+     "exp": "Perceptual (shape) constancy keeps objects looking the same as the retinal image changes.",
+     "why": [
+      "Adaptation is a fading response, not a stable shape.",
+      "That is a depth cue about distance.",
+      "",
+      "That is where the optic nerve leaves the eye."
      ]
     }
    ]
