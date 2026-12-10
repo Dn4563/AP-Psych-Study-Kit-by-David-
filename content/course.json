@@ -6,7 +6,49 @@
   "accent": "#2F6B5E",
   "accentDark": "#7FC2B1",
   "examTab": "Mock exam",
-  "midterm": {"date": "2026-12-11", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "units": ["u0", "u1", "u5", "per"], "scope": "Unit 0 (perspectives, research, statistics), Unit 1 (neuroscience, senses, sleep, drugs, with Perception) and Unit 5 (health, disorders, treatment).", "verify": "Date and time: school schedule (Midterm Exam Schedule 2026). Format and units from David (Dec 4); units 0, 1, 5 were 'I think', and Perception is counted with Unit 1: VERIFY."},
+  "midterm": {"date": "2026-12-11", "time": "8–10 A.M.", "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)", "mins": 120, "format": "50 multiple choice + 1 AAQ", "mc": 50, "aaq": 1, "units": ["u0", "u1", "u5", "per"], "scope": "Unit 0 (perspectives, research, statistics), Unit 1 (neuroscience, senses, sleep, drugs, with Perception) and Unit 5 (health, disorders, treatment).", "verify": "Date and time: school schedule (Midterm Exam Schedule 2026). Format and units confirmed by David (Dec 9). Perception is counted with Unit 1.",
+    "links": {
+      "title": "Kahoot practice",
+      "note": "Seven Kahoots made for this midterm. Start with Neurons and the Brain; each one opens in a new tab.",
+      "items": [
+        {
+          "title": "Neurons and the Brain",
+          "detail": "30 questions, 14 on neurotransmitters",
+          "url": "https://create.kahoot.it/details/eeb195ea-e86b-4c53-9911-6beb53312326",
+          "start": true
+        },
+        {
+          "title": "Disorders",
+          "detail": "30 questions",
+          "url": "https://create.kahoot.it/details/c545a11a-0bb4-4273-9549-2145277d826f"
+        },
+        {
+          "title": "Stress and Treatment",
+          "detail": "25 questions",
+          "url": "https://create.kahoot.it/details/aa2cb0d5-79e9-4ed7-b9d2-eabd86b62bc3"
+        },
+        {
+          "title": "Research and Perspectives",
+          "detail": "25 questions",
+          "url": "https://create.kahoot.it/details/a00c098a-9c99-4899-b3b0-00b0bd4d47fa"
+        },
+        {
+          "title": "Senses and Perception",
+          "detail": "25 questions",
+          "url": "https://create.kahoot.it/details/42836bf1-43a9-4d2d-b321-e5444ebb8c13"
+        },
+        {
+          "title": "Sleep and Drugs",
+          "detail": "25 questions",
+          "url": "https://create.kahoot.it/details/cb46ba2e-5fd0-45f8-992c-f500eccee53d"
+        },
+        {
+          "title": "Full mixed review",
+          "detail": "Units 0, 1 and 5, 50 questions",
+          "url": "https://create.kahoot.it/details/6b6ee602-794f-4e7f-9b72-1b66f960e3e5"
+        }
+      ]
+    }},
   "units": [
     { "id": "u0", "dir": "unit-00", "label": "Unit 0", "title": "Perspectives, Research & Statistics", "blurb": "The seven perspectives, research methods, and statistics and data.", "learnMix": true },
     { "id": "u1", "dir": "unit-01", "label": "Unit 1", "title": "Neuroscience, Senses, Sleep & Drugs", "blurb": "The neuron, neurotransmitters, the nervous and endocrine systems, the brain, vision, the other senses, and sleep, consciousness and drugs. Optional: split brain.", "learnMix": true, "recall": true },
